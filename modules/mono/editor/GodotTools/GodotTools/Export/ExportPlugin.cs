@@ -1,3 +1,6 @@
+// This file provides the export plugin for the GodotTools module.
+// It defines the ExportPlugin class, which handles exporting C# scripts and managing I18N assemblies.
+// It also registers export settings and manages AOT options for different platforms.
 using Godot;
 using System;
 using System.Collections.Generic;

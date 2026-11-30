@@ -1,3 +1,6 @@
+// This file defines the GodotIdeServer class for managing the IDE server in the GodotTools module.
+// It handles listening for IDE client connections, launching the external IDE if needed, and sending messages to the IDE.
+// It also manages the server lifecycle, including starting, stopping, and disposing of resources.
 using System;
 using System.Collections.Generic;
 using System.IO;

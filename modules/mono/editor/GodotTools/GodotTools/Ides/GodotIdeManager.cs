@@ -1,3 +1,6 @@
+// This file defines the GodotIdeManager class for managing IDE integration in the GodotTools module.
+// It handles starting and managing the Godot IDE server, launching the appropriate external IDE, and sending messages to open files.
+// It also implements serialization listeners to properly manage the IDE server lifecycle.
 using System;
 using System.IO;
 using Godot;

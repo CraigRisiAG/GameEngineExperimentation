@@ -1,3 +1,6 @@
+// This file defines the Instance class for managing MonoDevelop IDE instances in the GodotTools module.
+// It handles launching the IDE, managing its process, and supporting different platforms (OSX, Windows, Unix-like).
+// It also includes logic for handling editor-specific bundle IDs and executable names on OSX.
 using System;
 using System.IO;
 using System.Collections.Generic;

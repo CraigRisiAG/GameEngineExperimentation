@@ -1,3 +1,6 @@
+// This file defines the RiderPathManager class for managing JetBrains Rider paths in the GodotTools module.
+// It handles retrieving the Rider path from editor settings, checking if the path is valid, and opening files in Rider.
+// It also includes logic for initializing the Rider path setting and updating it if necessary.
 using System;
 using System.Collections.Generic;
 using System.IO;

@@ -1,3 +1,6 @@
+
+// This file defines the RiderPathLocator class for locating JetBrains Rider installations on different platforms.
+// It supports Windows, macOS, and Linux, and includes logic for finding Rider installations via JetBrains Toolbox, desktop shortcuts, and common installation paths.   
 using System;
 using System.Collections.Generic;
 using System.IO;
