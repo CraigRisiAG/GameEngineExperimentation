@@ -1,3 +1,5 @@
+// This file defines the GodotIdeConnectionClient class for the GodotTools.IdeConnection module.
+// It provides a client implementation for IDE connections, handling the client-side handshake and server response validation.
 using System;
 using System.Net.Sockets;
 using System.Threading.Tasks;

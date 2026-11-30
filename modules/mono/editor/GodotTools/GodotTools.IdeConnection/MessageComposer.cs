@@ -1,3 +1,5 @@
+// This file defines the MessageComposer class for the GodotTools.IdeConnection module.
+// It provides functionality to compose messages with properly escaped and quoted arguments.
 using System.Linq;
 using System.Text;
 

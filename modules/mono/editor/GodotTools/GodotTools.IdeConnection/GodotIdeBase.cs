@@ -1,3 +1,5 @@
+// This file defines the GodotIdeBase class for the GodotTools.IdeConnection module.
+// It provides a base implementation for managing IDE connections, including connection handling, disposal, and logging.
 using System;
 using Path = System.IO.Path;
 

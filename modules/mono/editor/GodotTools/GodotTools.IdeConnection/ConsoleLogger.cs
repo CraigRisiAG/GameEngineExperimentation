@@ -1,3 +1,5 @@
+// This file defines the ConsoleLogger class for the GodotTools.IdeConnection module.
+// It provides a simple implementation of the ILogger interface that logs messages to the console.
 using System;
 
 namespace GodotTools.IdeConnection

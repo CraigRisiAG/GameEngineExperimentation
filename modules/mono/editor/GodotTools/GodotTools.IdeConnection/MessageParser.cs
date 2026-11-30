@@ -1,3 +1,5 @@
+// This file defines the MessageParser class for the GodotTools.IdeConnection module.
+// It provides functionality to parse messages with properly escaped and quoted arguments.
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;

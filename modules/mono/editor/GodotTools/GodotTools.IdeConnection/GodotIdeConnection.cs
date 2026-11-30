@@ -1,3 +1,5 @@
+// This file defines the GodotIdeConnection class for the GodotTools.IdeConnection module.
+// It provides the core functionality for managing IDE connections, including message handling, handshake, and connection lifecycle.
 using System;
 using System.Diagnostics;
 using System.IO;

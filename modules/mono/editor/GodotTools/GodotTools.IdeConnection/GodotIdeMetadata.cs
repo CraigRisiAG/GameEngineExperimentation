@@ -1,3 +1,5 @@
+// This file defines the GodotIdeMetadata struct for the GodotTools.IdeConnection module.
+// It encapsulates metadata about the IDE, including the port and the editor executable path.
 namespace GodotTools.IdeConnection
 {
     public struct GodotIdeMetadata

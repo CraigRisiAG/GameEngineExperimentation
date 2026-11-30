@@ -1,3 +1,5 @@
+// This file defines the Message struct for the GodotTools.IdeConnection module.
+// It represents a message with an ID and a set of arguments.
 using System.Linq;
 
 namespace GodotTools.IdeConnection

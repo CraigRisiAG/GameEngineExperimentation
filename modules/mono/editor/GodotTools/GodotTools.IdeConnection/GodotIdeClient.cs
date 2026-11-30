@@ -1,3 +1,5 @@
+// This file defines the GodotIdeClient class for the GodotTools.IdeConnection module.
+// It provides an abstract base for IDE clients, handling metadata reading, server connection, and file system watching.
 using System;
 using System.Collections.Generic;
 using System.IO;

@@ -1,3 +1,5 @@
+// This file defines assembly-level attributes for the GodotTools.IdeConnection module.
+// It includes metadata such as title, description, version, and COM exposure.
 using System.Reflection;
 using System.Runtime.InteropServices;
 
