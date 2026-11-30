@@ -1,3 +1,6 @@
+// This file provides utility functions for finding the MSBuild executable on both Windows and Unix-like systems.
+// It handles different build tools, including Visual Studio MSBuild, Mono MSBuild, and JetBrains MSBuild.
+// It also includes logic to search common installation directories and environment paths for MSBuild.
 using System;
 using System.Collections.Generic;
 using System.IO;

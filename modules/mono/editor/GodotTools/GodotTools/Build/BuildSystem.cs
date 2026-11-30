@@ -1,3 +1,7 @@
+// This file provides the build system for the GodotTools module using MSBuild.
+// It defines functions to launch and manage the build process, handle custom build properties,
+// and support both synchronous and asynchronous builds. It also includes logic for using Mono's
+// MSBuild on Windows and managing environment variables required for the build.
 using GodotTools.Core;
 using System;
 using System.Collections.Generic;
