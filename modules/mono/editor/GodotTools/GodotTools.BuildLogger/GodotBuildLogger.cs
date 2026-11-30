@@ -1,3 +1,5 @@
+// This file defines the GodotBuildLogger class for the GodotTools module.
+// It provides a custom MSBuild logger that writes build logs and issues to specified files.
 using System;
 using System.IO;
 using System.Security;
