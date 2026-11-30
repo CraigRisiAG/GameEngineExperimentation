@@ -1,3 +1,5 @@
+// This file defines the ScriptClassParser class for parsing C# script files in the GodotTools module.
+// It provides functionality to extract class declarations, including their names, namespaces, nesting status, and base class count.
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;

@@ -1,3 +1,5 @@
+// This file defines the Globals class for accessing global and editor-specific settings in the GodotTools module.
+// It provides methods for retrieving global and editor settings with default values, and includes support for translation of text.
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.CompilerServices;
 

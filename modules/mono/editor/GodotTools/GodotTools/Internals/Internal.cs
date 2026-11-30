@@ -1,3 +1,5 @@
+// This file defines the Internal class for providing low-level internal calls and utilities in the GodotTools module.
+// It includes methods for updating API assemblies, handling editor interactions, and accessing various Godot and Mono-related information.
 using System;
 using System.Runtime.CompilerServices;
 using Godot;

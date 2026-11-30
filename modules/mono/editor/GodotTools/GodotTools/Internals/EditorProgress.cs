@@ -1,3 +1,5 @@
+// This file defines the EditorProgress class for managing progress tasks in the Godot editor.
+// It provides methods for creating, updating, and disposing of progress tasks, and ensures proper handling of the editor's progress UI.
 using System;
 using System.Runtime.CompilerServices;
 using Godot;

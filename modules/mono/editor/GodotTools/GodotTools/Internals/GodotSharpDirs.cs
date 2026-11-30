@@ -1,3 +1,5 @@
+// This file defines the GodotSharpDirs class for accessing various directory paths related to Godot and Mono in the GodotTools module.
+// It provides properties for common resource, Mono, and editor tool directories, and includes platform-specific paths where applicable.
 using System.Runtime.CompilerServices;
 
 namespace GodotTools.Internals
