@@ -1,4 +1,6 @@
-
+// This file defines the ScriptClassParser class for the GodotTools module.
+// It provides functionality to parse C# script classes, including tokenizing
+// the source code.
 #include "script_class_parser.h"
 
 #include "core/map.h"

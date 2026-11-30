@@ -1,4 +1,6 @@
-
+// This file defines the GodotSharpExport namespace for the GodotTools module.
+// It provides functions to retrieve assembly references and their dependencies
+// for C# projects.
 #include "godotsharp_export.h"
 
 #include <mono/metadata/image.h>

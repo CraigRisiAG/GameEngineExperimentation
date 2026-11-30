@@ -1,4 +1,6 @@
-
+// This file defines the BindingsGenerator class for the GodotTools module.
+// It provides structures and interfaces to represent Godot classes, methods,
+// properties, signals, and types for C# binding generation.
 #ifndef BINDINGS_GENERATOR_H
 #define BINDINGS_GENERATOR_H
 

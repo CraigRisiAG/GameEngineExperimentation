@@ -1,4 +1,6 @@
-
+// This file defines the editor internal calls for the GodotTools module.
+// It provides functions to access GodotSharp directories and manage editor
+// progress tasks.
 #include "editor_internal_calls.h"
 
 #ifdef UNIX_ENABLED

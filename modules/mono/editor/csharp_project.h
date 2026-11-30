@@ -1,4 +1,6 @@
-
+// This file defines the CSharpProject namespace for the GodotTools module.
+// It provides functions to manipulate C# project files, including adding items
+// to the project.
 #ifndef CSHARP_PROJECT_H
 #define CSHARP_PROJECT_H
 

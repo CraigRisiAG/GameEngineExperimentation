@@ -1,4 +1,6 @@
-
+// This file defines the BindingsGenerator class for the GodotTools module.
+// It provides functionality to generate C# bindings for Godot classes and
+// methods.]
 #include "bindings_generator.h"
 
 #if defined(DEBUG_METHODS_ENABLED) && defined(TOOLS_ENABLED)
