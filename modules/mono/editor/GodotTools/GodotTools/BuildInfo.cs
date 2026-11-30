@@ -1,3 +1,5 @@
+// This file defines the BuildInfo class for the GodotTools module.
+// It represents information about a build, including the solution, configuration, and custom properties.
 using System;
 using Godot;
 using Godot.Collections;

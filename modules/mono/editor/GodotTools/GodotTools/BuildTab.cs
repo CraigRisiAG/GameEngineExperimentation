@@ -1,3 +1,5 @@
+// This file defines the BuildTab class for the GodotTools module.
+// It provides a UI component for displaying build results, issues, and handling user interactions with build issues.
 using Godot;
 using System;
 using Godot.Collections;

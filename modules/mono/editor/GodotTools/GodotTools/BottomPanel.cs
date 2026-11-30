@@ -1,3 +1,5 @@
+// This file defines the BottomPanel class for the GodotTools module.
+// It provides a bottom panel UI component with tabs for build information, warnings, errors, and log viewing.
 using Godot;
 using System;
 using System.IO;

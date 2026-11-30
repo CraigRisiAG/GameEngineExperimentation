@@ -1,3 +1,5 @@
+// This file defines the HotReloadAssemblyWatcher class for the GodotTools module.
+// It provides functionality to watch for assembly changes and trigger hot reloads when necessary.
 using Godot;
 using GodotTools.Internals;
 using static GodotTools.Internals.Globals;

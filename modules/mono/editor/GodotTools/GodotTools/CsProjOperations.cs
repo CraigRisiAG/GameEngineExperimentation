@@ -1,3 +1,5 @@
+// This file defines the CsProjOperations class for the GodotTools module.
+// It provides methods for generating game projects, adding items to project files, and generating scripts metadata.
 using Godot;
 using System;
 using Godot.Collections;

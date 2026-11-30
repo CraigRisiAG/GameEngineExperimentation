@@ -1,3 +1,5 @@
+// This file defines the BuildManager class for the GodotTools module.
+// It provides methods for managing and executing builds, including synchronous and asynchronous build operations.
 using System;
 using System.Collections.Generic;
 using System.IO;

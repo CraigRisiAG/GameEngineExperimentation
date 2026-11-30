@@ -1,3 +1,6 @@
+
+// This file defines the GodotSharpEditor class for the GodotTools module.
+// It provides the main editor plugin for C# support, including project solution creation, menu handling, and integration with external IDEs.
 using Godot;
 using GodotTools.Export;
 using GodotTools.Utils;
