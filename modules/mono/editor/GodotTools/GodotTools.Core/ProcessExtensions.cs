@@ -1,3 +1,5 @@
+// This file defines extension methods for the Process class in the GodotTools.Core module.
+// It provides asynchronous waiting for process exit with cancellation support.
 using System;
 using System.Diagnostics;
 using System.Threading;

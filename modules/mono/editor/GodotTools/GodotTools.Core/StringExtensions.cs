@@ -1,3 +1,5 @@
+// This file defines extension methods for the string class in the GodotTools.Core module.
+// It provides utilities for path manipulation, CSV escaping, and safe directory name generation.
 using System;
 using System.Collections.Generic;
 using System.IO;
