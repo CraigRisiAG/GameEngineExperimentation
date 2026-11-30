@@ -1,3 +1,5 @@
+// This file defines the NotifyAwaiter class for the GodotTools module.
+// It provides an awaiter that can be manually notified of completion or exceptions.
 using System;
 using System.Runtime.CompilerServices;
 

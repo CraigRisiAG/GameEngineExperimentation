@@ -1,3 +1,5 @@
+// This file defines assembly-level attributes for the GodotTools module.
+// It includes metadata such as title, description, version, and signing information.
 using System.Reflection;
 using System.Runtime.CompilerServices;
 

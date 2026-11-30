@@ -1,3 +1,5 @@
+// This file defines the Directory utility class for the GodotTools module.
+// It provides methods for checking existence, creating, deleting, and enumerating directories with support for Godot's globalized paths.
 using System.IO;
 using Godot;
 

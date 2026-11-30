@@ -1,3 +1,5 @@
+// This file defines the File utility class for the GodotTools module.
+// It provides methods for reading, writing, copying, and deleting files with support for Godot's globalized paths.
 using System;
 using Godot;
 

@@ -1,3 +1,5 @@
+// This file defines the OS utility class for the GodotTools module.
+// It provides methods and properties for detecting the current operating system, platform-specific paths, and Unix-like environment checks.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;

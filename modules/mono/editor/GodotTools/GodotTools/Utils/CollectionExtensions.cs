@@ -1,3 +1,5 @@
+// This file defines extension methods for collections in the GodotTools module.
+// It includes methods for selecting the first non-null element based on a predicate and enumerating lines from a TextReader.
 using System;
 using System.Collections.Generic;
 using System.IO;
