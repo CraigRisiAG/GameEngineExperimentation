@@ -1,3 +1,5 @@
+// This file defines the DotNetSolution class for the GodotTools.ProjectEditor module.
+// It provides functionality to manage .NET solution files, including adding, removing, and saving projects.
 using GodotTools.Core;
 using System.Collections.Generic;
 using System.IO;

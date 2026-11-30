@@ -1,3 +1,5 @@
+// This file defines the API assembly names and types for the GodotTools.ProjectEditor module.
+// It provides constants for the solution and assembly names, as well as an enumeration for the assembly types.
 namespace GodotTools
 {
     public static class ApiAssemblyNames

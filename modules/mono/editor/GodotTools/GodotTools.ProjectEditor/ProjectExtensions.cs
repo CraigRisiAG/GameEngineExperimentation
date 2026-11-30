@@ -1,3 +1,5 @@
+// This file defines the ProjectExtensions class for the GodotTools.ProjectEditor module.
+// It provides extension methods for the ProjectRootElement class to find, add, and remove project items.
 using GodotTools.Core;
 using System;
 using System.Collections.Generic;

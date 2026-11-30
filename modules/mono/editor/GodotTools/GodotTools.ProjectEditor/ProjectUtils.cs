@@ -1,3 +1,5 @@
+// This file defines the ProjectUtils class for the GodotTools.ProjectEditor module.
+// It provides utility methods to manipulate C# project files, including adding, renaming, and removing items.
 using GodotTools.Core;
 using System.Collections.Generic;
 using System.Diagnostics;

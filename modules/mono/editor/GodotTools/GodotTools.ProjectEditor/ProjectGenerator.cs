@@ -1,3 +1,5 @@
+// This file defines the ProjectGenerator class for the GodotTools.ProjectEditor module.
+// It provides functionality to generate C# project files, including setting up references, compile items, and assembly info.
 using GodotTools.Core;
 using System;
 using System.Collections.Generic;

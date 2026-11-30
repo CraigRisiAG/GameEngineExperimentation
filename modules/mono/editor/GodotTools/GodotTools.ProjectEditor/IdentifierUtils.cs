@@ -1,3 +1,5 @@
+// This file defines the IdentifierUtils class for the GodotTools.ProjectEditor module.
+// It provides utility methods to sanitize and validate C# identifiers and qualified identifiers.
 using System;
 using System.Collections.Generic;
 using System.Globalization;
