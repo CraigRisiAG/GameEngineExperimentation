@@ -1,3 +1,5 @@
+// This file contains the Array class for Godot, representing a dynamic array.
+// It provides methods and properties for manipulating the array, such as adding, removing, and accessing elements.
 using System;
 using System.Collections.Generic;
 using System.Collections;

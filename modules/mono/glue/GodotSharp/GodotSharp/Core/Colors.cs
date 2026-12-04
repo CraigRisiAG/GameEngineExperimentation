@@ -1,3 +1,5 @@
+// This file contains the Colors class for Godot, providing a collection of named colors.
+// It includes a dictionary mapping color names to their corresponding Color values.
 using System;
 using System.Collections.Generic;
 

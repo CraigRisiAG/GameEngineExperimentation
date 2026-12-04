@@ -1,3 +1,5 @@
+// This file contains the GodotTraceListener class for Godot, providing a custom trace listener that redirects trace output to the Godot console.
+// It includes methods for writing messages, writing lines, and handling assertion failures.
 using System;
 using System.Diagnostics;
 

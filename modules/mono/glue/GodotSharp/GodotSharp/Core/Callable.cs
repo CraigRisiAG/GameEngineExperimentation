@@ -1,3 +1,5 @@
+// This file contains the Callable struct for Godot, representing a callable object.
+// It provides properties and constructors for working with callables, including target objects, method names, and delegates.
 using System;
 
 namespace Godot

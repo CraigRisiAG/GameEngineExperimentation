@@ -1,3 +1,5 @@
+// This file contains the GodotTaskScheduler class for Godot, providing a custom task scheduler that works with the GodotSynchronizationContext.
+// It includes methods for queuing, executing, and managing tasks in a thread-safe manner.
 using System;
 using System.Collections.Generic;
 using System.Linq;

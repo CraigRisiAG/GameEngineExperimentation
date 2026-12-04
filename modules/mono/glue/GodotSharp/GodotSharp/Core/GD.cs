@@ -1,3 +1,5 @@
+// This file contains the GD class for Godot, providing various utility methods and constants.
+// It includes methods for type conversion, random number generation, printing, and more.
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;

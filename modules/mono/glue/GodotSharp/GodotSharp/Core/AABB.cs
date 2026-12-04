@@ -1,3 +1,5 @@
+// This file contains the AABB struct for Godot, representing an axis-aligned bounding box in 3D space.
+// It provides properties and methods for working with the bounding box, such as position, size, expansion, and axis calculations.  
 // file: core/math/aabb.h
 // commit: 7ad14e7a3e6f87ddc450f7e34621eb5200808451
 // file: core/math/aabb.cpp

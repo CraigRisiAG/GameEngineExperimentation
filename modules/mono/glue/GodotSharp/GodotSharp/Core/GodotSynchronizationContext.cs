@@ -1,3 +1,5 @@
+// This file contains the GodotSynchronizationContext class for Godot, providing a custom synchronization context for handling Godot's main thread execution.
+// It includes methods for posting work items and executing pending continuations.
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Threading;

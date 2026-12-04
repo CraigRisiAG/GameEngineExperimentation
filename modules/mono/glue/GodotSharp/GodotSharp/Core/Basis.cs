@@ -1,3 +1,5 @@
+// This file contains the Basis struct for Godot, representing a 3x3 transformation matrix.
+// It provides properties and methods for working with the basis, such as accessing rows, columns, scale, and rotation.
 using System;
 using System.Runtime.InteropServices;
 #if REAL_T_IS_DOUBLE

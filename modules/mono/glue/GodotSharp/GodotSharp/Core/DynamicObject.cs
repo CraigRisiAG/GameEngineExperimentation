@@ -1,4 +1,5 @@
-
+// This file contains the DynamicGodotObject class for Godot, representing a dynamic wrapper around a Godot.Object.
+// It provides dynamic access to the members of the Godot.Object, including engine members and script-attached members.
 using System;
 using System.Collections.Generic;
 using System.Dynamic;

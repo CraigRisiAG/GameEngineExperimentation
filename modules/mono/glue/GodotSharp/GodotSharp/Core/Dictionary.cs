@@ -1,3 +1,5 @@
+// This file contains the Dictionary class for Godot, representing a key-value collection.
+// It provides methods and properties for manipulating the dictionary, including adding, removing, and accessing elements.
 using System;
 using System.Collections.Generic;
 using System.Collections;

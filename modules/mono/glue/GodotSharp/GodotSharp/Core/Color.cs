@@ -1,3 +1,5 @@
+// This file contains the Color struct for Godot, representing a color with red, green, blue, and alpha components.
+// It provides properties and methods for working with colors, including conversions to and from HSV and 8-bit color components.
 using System;
 using System.Runtime.InteropServices;
 

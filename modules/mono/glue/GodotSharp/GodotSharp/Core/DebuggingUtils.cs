@@ -1,3 +1,5 @@
+// This file contains the DebuggingUtils class for Godot, providing utility methods for debugging.
+// It includes methods for appending type names, installing trace listeners, and retrieving stack frame information.
 using System;
 using System.Diagnostics;
 using System.Reflection;

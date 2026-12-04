@@ -1,3 +1,5 @@
+// This file contains the DelegateUtils class for Godot, providing utility methods for serializing delegates.
+// It includes methods for handling static, Godot object, and compiler-generated delegates.
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
