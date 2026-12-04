@@ -1,3 +1,5 @@
+// This file contains extension methods for the ResourceLoader class in Godot, providing generic versions of common resource loading methods.
+// The Load<T> method allows for type-safe loading of resources, reducing the need for manual casting.  
 namespace Godot
 {
     public static partial class ResourceLoader

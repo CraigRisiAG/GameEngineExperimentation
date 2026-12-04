@@ -1,3 +1,5 @@
+// This file contains extension methods for the Object class in Godot, providing utility functions for instance validation and weak references.
+// IsInstanceValid checks if a given Object instance is valid, and WeakRef creates a weak reference to an Object.
 using System;
 using System.Runtime.CompilerServices;
 

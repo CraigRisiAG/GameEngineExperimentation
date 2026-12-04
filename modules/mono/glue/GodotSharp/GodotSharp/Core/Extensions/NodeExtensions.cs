@@ -1,3 +1,5 @@
+// This file contains extension methods for the Node class in Godot, providing generic versions of common node retrieval methods.
+// These methods allow for type-safe retrieval of nodes, children, owners, and parents, reducing the need for manual casting.
 namespace Godot
 {
     public partial class Node
