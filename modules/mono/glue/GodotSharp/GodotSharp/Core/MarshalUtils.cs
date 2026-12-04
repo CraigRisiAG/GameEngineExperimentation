@@ -1,3 +1,5 @@
+// This file contains the MarshalUtils class for Godot, providing utility methods for working with generic types and collections.
+// It includes methods for checking type definitions, retrieving element types, and determining assignability of generic interfaces.
 using System;
 using System.Collections;
 using System.Collections.Generic;

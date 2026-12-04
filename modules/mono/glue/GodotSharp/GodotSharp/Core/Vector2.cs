@@ -1,3 +1,5 @@
+// This file contains the Vector2 struct for Godot, representing a 2D vector.
+// It includes methods for vector arithmetic, normalization, interpolation, and geometric calculations.
 // file: core/math/math_2d.h
 // commit: 7ad14e7a3e6f87ddc450f7e34621eb5200808451
 // file: core/math/math_2d.cpp

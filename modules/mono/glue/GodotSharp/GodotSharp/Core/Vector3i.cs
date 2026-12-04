@@ -1,3 +1,5 @@
+// This file contains the Vector3i struct for Godot, representing a 3D vector with integer components.
+// It includes methods for vector arithmetic, geometric calculations, and utility functions.
 using System;
 using System.Runtime.InteropServices;
 

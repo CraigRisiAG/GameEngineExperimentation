@@ -1,3 +1,5 @@
+// This file contains the SignalInfo struct for Godot, representing information about a signal.
+// It includes the signal's owner and name.
 namespace Godot
 {
     public struct SignalInfo

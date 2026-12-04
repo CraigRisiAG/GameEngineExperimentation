@@ -1,3 +1,5 @@
+// This file contains the NodePath class for Godot, providing a managed wrapper around Godot's NodePath type.
+// It includes methods for constructing, manipulating, and querying node paths.
 using System;
 using System.Runtime.CompilerServices;
 

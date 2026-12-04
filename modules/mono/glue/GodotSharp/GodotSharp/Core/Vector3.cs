@@ -1,3 +1,5 @@
+// This file contains the Vector3 struct for Godot, representing a 3D vector.
+// It includes methods for vector arithmetic, normalization, interpolation, and geometric calculations.
 // file: core/math/vector3.h
 // commit: bd282ff43f23fe845f29a3e25c8efc01bd65ffb0
 // file: core/math/vector3.cpp

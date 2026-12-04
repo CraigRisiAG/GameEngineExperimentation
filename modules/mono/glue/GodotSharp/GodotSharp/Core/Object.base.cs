@@ -1,3 +1,5 @@
+// This file contains the Object class for Godot, providing a managed wrapper around Godot's Object type.
+// It includes methods for construction, disposal, signal handling, and dynamic object access.
 using System;
 using System.Runtime.CompilerServices;
 

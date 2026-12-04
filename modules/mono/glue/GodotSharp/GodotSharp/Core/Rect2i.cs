@@ -1,3 +1,5 @@
+// This file contains the Rect2i struct for Godot, representing a 2D rectangle with integer coordinates.
+// It includes methods for area calculation, intersection tests, expansion, and margin manipulation.
 using System;
 using System.Runtime.InteropServices;
 

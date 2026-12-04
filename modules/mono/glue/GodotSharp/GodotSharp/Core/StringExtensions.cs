@@ -1,3 +1,5 @@
+// This file contains extension methods for the string class in Godot.
+// It includes methods for slicing, counting substrings, escaping characters, and other string manipulations.
 using System;
 using System.Collections.Generic;
 using System.Globalization;

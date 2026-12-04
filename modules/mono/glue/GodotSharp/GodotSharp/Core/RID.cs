@@ -1,3 +1,5 @@
+// This file contains the RID class for Godot, representing a resource ID.
+// It includes methods for construction, disposal, and retrieving the ID.
 using System;
 using System.Runtime.CompilerServices;
 

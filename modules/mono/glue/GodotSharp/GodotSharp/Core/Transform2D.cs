@@ -1,3 +1,5 @@
+// This file contains the Transform2D struct for Godot, representing a 2D transformation including rotation, scale, and translation.
+// It includes methods for inversion, interpolation, and basis transformations.
 using System;
 using System.Runtime.InteropServices;
 #if REAL_T_IS_DOUBLE

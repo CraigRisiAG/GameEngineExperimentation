@@ -1,3 +1,5 @@
+// This file contains the SignalAwaiter class for Godot, providing an awaitable mechanism for signals.
+// It includes methods for connecting to signals, awaiting their completion, and retrieving the signal arguments.
 using System;
 using System.Runtime.CompilerServices;
 

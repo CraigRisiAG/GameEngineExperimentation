@@ -1,3 +1,5 @@
+// This file contains the Transform struct for Godot, representing a 3D transformation including rotation, scale, and translation.
+// It includes methods for inversion, interpolation, looking at a target, orthonormalization, rotation, scaling, and setting the look-at matrix.
 using System;
 using System.Runtime.InteropServices;
 #if REAL_T_IS_DOUBLE

@@ -1,3 +1,5 @@
+// This file contains the Plane struct for Godot, representing a mathematical plane in 3D space.
+// It includes methods for intersection tests, distance calculations, and plane normalization.
 using System;
 using System.Runtime.InteropServices;
 #if REAL_T_IS_DOUBLE

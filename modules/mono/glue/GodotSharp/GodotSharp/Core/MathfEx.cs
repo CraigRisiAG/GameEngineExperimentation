@@ -1,3 +1,5 @@
+// This file contains the MathfEx class for Godot, providing additional mathematical functions and constants beyond Mathf.
+// It includes methods for decimal precision, rounding, and approximate equality checks.
 using System;
 
 #if REAL_T_IS_DOUBLE

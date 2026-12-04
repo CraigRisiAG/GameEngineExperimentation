@@ -1,3 +1,5 @@
+// This file contains the Rect2 struct for Godot, representing a 2D rectangle.
+// It includes methods for area calculation, intersection tests, expansion, and margin manipulation.
 using System;
 using System.Runtime.InteropServices;
 #if REAL_T_IS_DOUBLE

@@ -1,3 +1,5 @@
+// This file contains the Mathf class for Godot, providing various mathematical functions and constants.
+// It includes methods for trigonometry, exponentiation, interpolation, and more.
 using System;
 #if REAL_T_IS_DOUBLE
 using real_t = System.Double;

@@ -1,3 +1,5 @@
+// This file contains the Quat struct for Godot, representing a quaternion used for 3D rotations.
+// It includes methods for normalization, inversion, spherical linear interpolation (Slerp), and conversion to Euler angles.
 using System;
 using System.Runtime.InteropServices;
 #if REAL_T_IS_DOUBLE

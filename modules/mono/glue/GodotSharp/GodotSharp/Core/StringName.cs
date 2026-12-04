@@ -1,3 +1,5 @@
+// This file contains the StringName class for Godot, representing a string optimized for use as a name.
+// It includes methods for construction, disposal, conversion to string, and checking if the name is empty.
 using System;
 using System.Runtime.CompilerServices;
 
