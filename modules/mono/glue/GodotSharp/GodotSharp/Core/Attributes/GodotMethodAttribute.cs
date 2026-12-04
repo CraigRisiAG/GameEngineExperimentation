@@ -1,3 +1,5 @@
+// This attribute is used to mark methods in Godot scripts, allowing them to be recognized by the Godot engine.
+
 using System;
 
 namespace Godot

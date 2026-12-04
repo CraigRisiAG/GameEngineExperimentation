@@ -1,3 +1,5 @@
+// This file contains attributes used for Remote Procedure Call (RPC) functionality in Godot scripts.
+// It defines attributes like Remote, Master, Puppet, and their synchronized variants.
 using System;
 
 namespace Godot
