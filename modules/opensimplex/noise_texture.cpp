@@ -1,4 +1,7 @@
-
+// This file implements the NoiseTexture class for the OpenSimplex module in
+// Godot. The NoiseTexture class generates a texture based on OpenSimplex noise,
+// with support for seamless tiling, normal map generation, and threaded
+// updates.
 #include "noise_texture.h"
 
 #include "core/core_string_names.h"

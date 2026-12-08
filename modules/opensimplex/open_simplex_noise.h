@@ -1,4 +1,7 @@
-
+// This header file declares the OpenSimplexNoise class for the OpenSimplex
+// module in Godot. The OpenSimplexNoise class provides functionality to
+// generate 1D, 2D, 3D, and 4D OpenSimplex noise, with support for multiple
+// octaves, seamless tiling, and image generation.
 #ifndef OPEN_SIMPLEX_NOISE_H
 #define OPEN_SIMPLEX_NOISE_H
 

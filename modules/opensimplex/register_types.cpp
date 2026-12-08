@@ -1,4 +1,6 @@
-
+// This file contains the registration functions for the OpenSimplex module in
+// Godot. It registers the OpenSimplexNoise and NoiseTexture classes with the
+// engine.
 #include "register_types.h"
 #include "noise_texture.h"
 #include "open_simplex_noise.h"

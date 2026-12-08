@@ -1,4 +1,7 @@
-
+// This file implements the OpenSimplexNoise class for the OpenSimplex module in
+// Godot. The OpenSimplexNoise class provides functionality to generate 2D and
+// 4D OpenSimplex noise, with support for multiple octaves, seamless tiling, and
+// image generation.
 #include "open_simplex_noise.h"
 
 #include "core/core_string_names.h"
