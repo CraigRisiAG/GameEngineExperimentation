@@ -1,3 +1,5 @@
+// Assembly information for the GodotSharpEditor assembly
+
 using System.Reflection;
 
 // Information about this assembly is defined by the following attributes.
