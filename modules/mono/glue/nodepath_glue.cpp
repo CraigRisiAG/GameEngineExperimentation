@@ -1,4 +1,6 @@
-
+// This file contains glue code for handling Godot NodePath objects in the
+// Mono/C# integration. It includes functions for constructing, destructing, and
+// manipulating NodePath instances.
 #include "nodepath_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

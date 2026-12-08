@@ -1,4 +1,6 @@
-
+// This header file declares the glue functions for handling Godot RID objects
+// in the Mono/C# integration. It includes functions for constructing,
+// destructing, and manipulating RID instances.
 #ifndef RID_GLUE_H
 #define RID_GLUE_H
 

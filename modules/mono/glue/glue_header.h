@@ -1,4 +1,6 @@
-
+// This header file includes all the necessary glue headers for the Mono/C#
+// integration with Godot. It also defines the function to register internal
+// calls that were not generated automatically.
 #ifdef MONO_GLUE_ENABLED
 
 #include "base_object_glue.h"

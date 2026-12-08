@@ -1,4 +1,7 @@
-
+// This header file declares the glue functions for handling various Godot
+// utility functions in the Mono/C# integration. It includes functions for
+// converting between Godot and Mono types, printing, random number generation,
+// and other miscellaneous utilities.
 #ifndef GD_GLUE_H
 #define GD_GLUE_H
 

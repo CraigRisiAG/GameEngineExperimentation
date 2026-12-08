@@ -1,4 +1,7 @@
-
+// This file contains glue code for handling various Godot utility functions in
+// the Mono/C# integration. It includes functions for converting between Godot
+// and Mono types, printing, random number generation, and other miscellaneous
+// utilities.
 #include "gd_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

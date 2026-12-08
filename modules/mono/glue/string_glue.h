@@ -1,4 +1,6 @@
-
+// This header file declares the glue functions for handling Godot String
+// objects in the Mono/C# integration. It includes functions for computing MD5
+// and SHA256 hashes, as well as finding substrings within strings.
 #ifndef STRING_GLUE_H
 #define STRING_GLUE_H
 

@@ -1,4 +1,6 @@
-
+// This header file declares the glue functions for handling Godot Array and
+// Dictionary collections in the Mono/C# integration. It includes functions for
+// constructing, destructing, and manipulating Array and Dictionary instances.
 #ifndef COLLECTIONS_GLUE_H
 #define COLLECTIONS_GLUE_H
 

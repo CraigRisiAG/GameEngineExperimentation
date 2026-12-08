@@ -1,4 +1,6 @@
-
+// This file contains glue code for handling Godot Array and Dictionary
+// collections in the Mono/C# integration. It includes functions for
+// constructing, destructing, and manipulating Array and Dictionary instances.
 #include "collections_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

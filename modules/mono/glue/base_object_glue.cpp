@@ -1,4 +1,7 @@
-
+// This file contains glue code for handling Godot Object and Reference
+// lifecycle events in the Mono/C# integration. It includes functions for
+// constructing and disposing managed and unmanaged objects, connecting signals,
+// and handling weak references.
 #include "base_object_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

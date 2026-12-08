@@ -1,4 +1,6 @@
-
+// This file contains glue code for handling Godot RID objects in the Mono/C#
+// integration. It includes functions for constructing, destructing, and
+// manipulating RID instances.
 #include "rid_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

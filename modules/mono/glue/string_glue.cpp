@@ -1,4 +1,6 @@
-
+// This file contains glue code for handling Godot String objects in the Mono/C#
+// integration. It includes functions for computing MD5 and SHA256 hashes, as
+// well as finding substrings within strings.
 #include "string_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

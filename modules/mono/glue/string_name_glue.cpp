@@ -1,4 +1,6 @@
-
+// This file contains glue code for handling Godot StringName objects in the
+// Mono/C# integration. It includes functions for constructing, destructing, and
+// manipulating StringName instances.
 #include "string_name_glue.h"
 
 #ifdef MONO_GLUE_ENABLED

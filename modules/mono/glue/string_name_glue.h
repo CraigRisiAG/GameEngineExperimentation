@@ -1,4 +1,6 @@
-
+// This header file declares the glue functions for handling Godot StringName
+// objects in the Mono/C# integration. It includes functions for constructing,
+// destructing, and manipulating StringName instances.
 #ifndef STRING_NAME_GLUE_H
 #define STRING_NAME_GLUE_H
 

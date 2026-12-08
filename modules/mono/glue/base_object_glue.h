@@ -1,4 +1,7 @@
-
+// This header file declares the glue functions for handling Godot Object and
+// Reference lifecycle events in the Mono/C# integration. It includes functions
+// for constructing and disposing managed and unmanaged objects, connecting
+// signals, and handling weak references.
 #ifndef BASE_OBJECT_GLUE_H
 #define BASE_OBJECT_GLUE_H
 

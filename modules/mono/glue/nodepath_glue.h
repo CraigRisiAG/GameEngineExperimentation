@@ -1,4 +1,6 @@
-
+// This header file declares the glue functions for handling Godot NodePath
+// objects in the Mono/C# integration. It includes functions for constructing,
+// destructing, and manipulating NodePath instances.
 #ifndef NODEPATH_GLUE_H
 #define NODEPATH_GLUE_H
 

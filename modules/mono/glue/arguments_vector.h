@@ -1,4 +1,6 @@
-
+// ArgumentsVector is a template class that manages a dynamic array of elements
+// with a small fixed-size pool optimization. It uses a small fixed-size pool to
+// avoid heap allocations for small arrays, improving performance.
 #ifndef ARGUMENTS_VECTOR_H
 #define ARGUMENTS_VECTOR_H
 
