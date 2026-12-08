@@ -1,4 +1,6 @@
-
+// This header file defines various constants and macros used in the Godot
+// Mono/C# integration. It includes definitions for namespaces, assembly names,
+// and binding-related class and field names.
 #ifndef GODOTSHARP_DEFS_H
 #define GODOTSHARP_DEFS_H
 

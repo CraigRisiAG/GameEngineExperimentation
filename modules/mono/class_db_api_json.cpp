@@ -1,4 +1,7 @@
-
+// This file contains functions for exporting the Godot ClassDB API to JSON.
+// It iterates over classes, methods, constants, signals, and properties, and
+// generates a JSON representation that can be used for documentation or
+// introspection purposes.
 #include "class_db_api_json.h"
 
 #ifdef DEBUG_METHODS_ENABLED

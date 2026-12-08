@@ -1,4 +1,7 @@
-
+// This file contains the implementation of the ManagedCallable class, which
+// represents a managed C# delegate in Godot's Mono integration. It provides
+// functions for comparing, hashing, and invoking delegates, as well as handling
+// hot-reload scenarios and managing delegate lifetimes.
 #include "managed_callable.h"
 
 #include "csharp_script.h"

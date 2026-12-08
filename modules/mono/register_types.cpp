@@ -1,4 +1,7 @@
-
+// This file contains the registration and unregistration functions for the
+// Godot Mono/C# integration types. It registers the CSharpScript class, the
+// GodotSharp singleton, and the C# script language with the engine. It also
+// manages the resource format loaders and savers for C# scripts.
 #include "register_types.h"
 
 #include "core/engine.h"

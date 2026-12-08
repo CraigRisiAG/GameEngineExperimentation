@@ -1,4 +1,7 @@
-
+// This header file declares functions for retrieving various directory paths
+// used by the Godot Mono/C# integration. It provides functions to get resource
+// directories, Mono user directories, and platform-specific paths for
+// assemblies, logs, and configuration files.
 #ifndef GODOTSHARP_DIRS_H
 #define GODOTSHARP_DIRS_H
 

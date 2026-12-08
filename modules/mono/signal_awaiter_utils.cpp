@@ -1,4 +1,7 @@
-
+// This file contains utility functions and classes for handling signal awaiters
+// in Godot's Mono/C# integration. It provides the SignalAwaiterCallable class,
+// which wraps a C# awaiter and allows it to be used as a Callable in Godot. It
+// also includes comparison, hashing, and invocation logic for these callables.
 #include "signal_awaiter_utils.h"
 
 #include "csharp_script.h"

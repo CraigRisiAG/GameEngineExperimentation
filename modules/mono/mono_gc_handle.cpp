@@ -1,4 +1,8 @@
-
+// This file contains the implementation of the MonoGCHandleData and
+// MonoGCHandleRef classes, which manage Mono garbage-collected handles in
+// Godot's Mono integration. It provides functions for creating strong and weak
+// handles, releasing them, and wrapping them in reference-counted objects for
+// safe usage within the engine.
 #include "mono_gc_handle.h"
 
 #include "mono_gd/gd_mono.h"

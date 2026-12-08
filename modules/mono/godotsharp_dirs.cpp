@@ -1,4 +1,10 @@
-
+// This file contains functions and classes for managing directory paths used by
+// the Godot Mono/C# integration. It defines the GodotSharpDirs namespace with
+// utility functions to get expected build configurations and Mono user
+// directories. The _GodotSharpDirs class encapsulates various directory paths
+// for resources, assemblies, temporary files, and Mono-related directories,
+// handling platform-specific differences and editor/export template
+// distinctions.
 #include "godotsharp_dirs.h"
 
 #include "core/os/dir_access.h"

@@ -1,4 +1,7 @@
-
+// This file contains the implementation of the CSharpScript class and the
+// CSharpLanguage integration for Godot's Mono/C# support. It handles script
+// execution, initialization, finalization, and provides various utility
+// functions for managing C# scripts within the Godot engine.
 #include "csharp_script.h"
 
 #include <mono/metadata/threads.h>

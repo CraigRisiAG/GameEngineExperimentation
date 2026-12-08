@@ -1,4 +1,8 @@
-
+// This header file declares the MonoGCHandleData struct and the MonoGCHandleRef
+// class, which manage Mono garbage-collected handles in Godot's Mono
+// integration. It provides functions for creating strong and weak handles,
+// releasing them, and wrapping them in reference-counted objects for safe usage
+// within the engine.
 #ifndef CSHARP_GC_HANDLE_H
 #define CSHARP_GC_HANDLE_H
 

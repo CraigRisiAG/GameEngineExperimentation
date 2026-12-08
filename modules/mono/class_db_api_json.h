@@ -1,4 +1,8 @@
-
+// This header file declares the function for exporting the Godot ClassDB API to
+// JSON. It provides a single function, `class_db_api_to_json`, which takes an
+// output file path and an API type, and generates a JSON representation of the
+// classes, methods, constants, signals, and properties exposed by the specified
+// API.
 #ifndef CLASS_DB_API_JSON_H
 #define CLASS_DB_API_JSON_H
 

@@ -1,3 +1,6 @@
+# This file contains the build configuration for the Mono module in Godot.
+# It defines functions for checking if the module can be built on a given platform,
+# configuring the build environment, and providing documentation-related information.
 def can_build(env, platform):
     return True
 

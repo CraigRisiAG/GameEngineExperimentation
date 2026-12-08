@@ -1,4 +1,8 @@
-
+// This header file declares the CSharpScript class and related structures for
+// Godot's Mono/C# integration. It includes definitions for handling C# script
+// signals, events, and instance management, as well as tools-related features
+// for the editor. It also provides utility functions for casting script
+// instances and managing script exports and placeholders.
 #ifndef CSHARP_SCRIPT_H
 #define CSHARP_SCRIPT_H
 
