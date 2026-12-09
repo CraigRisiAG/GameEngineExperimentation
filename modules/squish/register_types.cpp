@@ -1,4 +1,6 @@
-
+// This file registers and unregisters the Squish types within the engine.
+// It sets up the necessary bindings for image compression and decompression
+// using the Squish library.
 #include "register_types.h"
 #include "image_compress_squish.h"
 

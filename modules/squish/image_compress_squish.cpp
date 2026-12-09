@@ -1,4 +1,7 @@
-
+// This file implements image compression and decompression using the Squish
+// library. It provides functions to compress images into various
+// Squish-supported formats and to decompress them back into standard image
+// formats.
 #include "image_compress_squish.h"
 
 #include <squish.h>

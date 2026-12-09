@@ -1,4 +1,7 @@
-
+// This header file declares functions for image compression and decompression
+// using the Squish library. It provides an interface for compressing images
+// into Squish-supported formats and decompressing them back into standard image
+// formats.
 #ifndef IMAGE_COMPRESS_SQUISH_H
 #define IMAGE_COMPRESS_SQUISH_H
 
