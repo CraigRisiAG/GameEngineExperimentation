@@ -1,4 +1,8 @@
-
+// This header file declares the RegEx and RegExMatch classes, which provide
+// functionality for working with regular expressions using the PCRE2 library.
+// It defines the interface for compiling patterns, searching strings, and
+// retrieving match information such as group counts, named groups, and matched
+// substrings.
 #ifndef REGEX_H
 #define REGEX_H
 

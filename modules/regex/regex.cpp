@@ -1,4 +1,7 @@
-
+// This file implements the RegEx functionality using the PCRE2 library. It
+// provides classes and methods for compiling regular expressions, matching
+// patterns against strings, and retrieving match information such as group
+// counts, named groups, and matched substrings.
 #include "regex.h"
 #include "core/os/memory.h"
 
