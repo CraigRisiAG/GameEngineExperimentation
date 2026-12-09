@@ -1,4 +1,5 @@
-
+// This file registers and unregisters the PVR types within the engine.
+// It sets up the resource loader for PVR textures.
 #include "register_types.h"
 
 #include "texture_loader_pvr.h"

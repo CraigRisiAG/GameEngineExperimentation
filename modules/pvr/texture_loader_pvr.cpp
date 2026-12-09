@@ -1,4 +1,6 @@
-
+// This file implements the texture loader for PVR textures. It handles loading
+// PVR files, determining the appropriate image format, and decompressing or
+// converting the texture data as needed.
 #include "texture_loader_pvr.h"
 #include "PvrTcEncoder.h"
 #include "RgbaBitmap.h"

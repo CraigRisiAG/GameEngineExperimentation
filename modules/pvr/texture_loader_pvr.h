@@ -1,4 +1,7 @@
-
+// This header file declares the ResourceFormatPVR class, which is responsible
+// for loading PVR textures. It defines the interface for the PVR texture
+// loader, including functions for loading resources, recognizing file
+// extensions, and handling resource types.
 #ifndef TEXTURE_LOADER_PVR_H
 #define TEXTURE_LOADER_PVR_H
 
