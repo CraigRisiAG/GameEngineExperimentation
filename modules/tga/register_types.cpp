@@ -1,4 +1,7 @@
-
+// This file registers and unregisters the TGA image loader type within the
+// engine. It provides the functions `register_tga_types` and
+// `unregister_tga_types` to add and remove the ImageLoaderTGA instance from the
+// engine's image format loaders.
 #include "register_types.h"
 
 #include "image_loader_tga.h"

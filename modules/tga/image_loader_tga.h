@@ -1,4 +1,7 @@
-
+// This header file declares the ImageLoaderTGA class for loading TGA images.
+// It defines the TGA image types, origins, and header structure, as well as
+// methods for decoding RLE-compressed TGA data and converting it into the
+// engine's Image format.
 #ifndef IMAGE_LOADER_TGA_H
 #define IMAGE_LOADER_TGA_H
 

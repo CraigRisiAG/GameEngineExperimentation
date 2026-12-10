@@ -1,4 +1,7 @@
-
+// This file implements the TGA image loader. It provides the ImageLoaderTGA
+// class with methods for decoding RLE-compressed TGA images and converting TGA
+// image data into the engine's Image format. It handles different pixel depths,
+// color maps, and image origins.
 #include "image_loader_tga.h"
 
 #include "core/os/os.h"
