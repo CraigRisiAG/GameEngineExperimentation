@@ -1,4 +1,8 @@
-
+// This file implements the registration and unregistration of the TinyEXR
+// module types within the engine. It provides the `register_tinyexr_types` and
+// `unregister_tinyexr_types` functions to manage the ImageLoaderTinyEXR
+// instance and the EXR image saving function in the engine's image handling
+// system.
 #include "register_types.h"
 
 #include "image_loader_tinyexr.h"

@@ -1,4 +1,8 @@
-
+// This file implements functions for saving images in the EXR format using the
+// TinyEXR library. It provides the `save_exr` function to write image data to
+// an EXR file, handling various pixel formats, channel counts, and pixel types.
+// The implementation ensures compatibility with Godot's image formats and
+// manages the conversion of channels and pixel types as needed.
 #include "image_saver_tinyexr.h"
 #include "core/math/math_funcs.h"
 

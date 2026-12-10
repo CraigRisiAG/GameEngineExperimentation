@@ -1,4 +1,9 @@
-
+// This file implements the ImageLoaderTinyEXR class for loading EXR images
+// using the TinyEXR library. It provides the `load_image` method to read EXR
+// image data from a file, parse it, and convert it into Godot-friendly image
+// formats. The implementation handles both tiled and non-tiled EXR images,
+// supports half and float pixel types, and manages RGBA and grayscale channels
+// appropriately.
 #include "image_loader_tinyexr.h"
 
 #include "core/os/os.h"
