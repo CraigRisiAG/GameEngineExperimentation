@@ -1,4 +1,9 @@
-
+// This header file declares the VideoStreamPlaybackTheora class for handling
+// Theora video streams. It defines the necessary structures, enums, and methods
+// for buffering, decoding, and playing Theora video streams, as well as
+// managing audio tracks and playback state. It also declares the
+// VideoStreamTheora resource and the ResourceFormatLoaderTheora for integrating
+// Theora video streams into the engine's resource system.
 #ifndef VIDEO_STREAM_THEORA_H
 #define VIDEO_STREAM_THEORA_H
 

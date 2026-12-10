@@ -1,4 +1,8 @@
-
+// This file implements the VideoStreamPlaybackTheora class for handling Theora
+// video streams. It provides methods for buffering data, queuing pages,
+// decoding video frames, and managing the playback state. The class supports
+// threaded streaming and integrates with the engine's image and texture systems
+// for rendering video frames.
 #include "video_stream_theora.h"
 
 #include "core/os/os.h"

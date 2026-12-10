@@ -1,4 +1,7 @@
-
+// This file registers and unregisters the Theora video stream type within the
+// engine. It provides the functions `register_theora_types` and
+// `unregister_theora_types` to add and remove the ResourceFormatLoaderTheora
+// instance from the engine's resource format loaders.
 #include "register_types.h"
 
 #include "video_stream_theora.h"
