@@ -1,4 +1,8 @@
-
+// This header file declares the ResourceImporterOGGVorbis class, which is
+// responsible for importing OGG Vorbis audio files using the stb_vorbis
+// library. It provides methods for specifying import options, recognized file
+// extensions, and handling the import process to create AudioStreamOGGVorbis
+// resources.
 #ifndef RESOURCEIMPORTEROGGVORBIS_H
 #define RESOURCEIMPORTEROGGVORBIS_H
 

@@ -1,4 +1,8 @@
-
+// This file implements the resource importer for OGG Vorbis audio files using
+// the stb_vorbis library. It provides the ResourceImporterOGGVorbis class,
+// which handles importing OGG Vorbis files, setting import options such as
+// looping and loop offset, and saving the imported audio stream as an
+// AudioStreamOGGVorbis resource.
 #include "resource_importer_ogg_vorbis.h"
 
 #include "core/io/resource_saver.h"

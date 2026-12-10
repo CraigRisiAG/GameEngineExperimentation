@@ -1,4 +1,9 @@
 
+// This header file declares the classes and methods for audio streaming of OGG
+// Vorbis files using the stb_vorbis library. It includes the
+// AudioStreamOGGVorbis and AudioStreamPlaybackOGGVorbis classes for managing
+// OGG Vorbis audio streams and playback.
+
 #ifndef AUDIO_STREAM_STB_VORBIS_H
 #define AUDIO_STREAM_STB_VORBIS_H
 

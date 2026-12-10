@@ -1,4 +1,6 @@
-
+// This file registers and unregisters the stb_vorbis types within the engine.
+// It sets up the necessary bindings for audio streaming of OGG Vorbis files
+// using the stb_vorbis library.
 #include "register_types.h"
 
 #include "audio_stream_ogg_vorbis.h"

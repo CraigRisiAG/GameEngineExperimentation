@@ -1,4 +1,8 @@
-
+// This file implements audio streaming for OGG Vorbis files using the
+// stb_vorbis library. It provides the AudioStreamPlaybackOGGVorbis class for
+// playback control, including starting, stopping, seeking, and mixing audio
+// frames. It also handles looping and memory management for the OGG Vorbis
+// stream.
 #include "audio_stream_ogg_vorbis.h"
 
 #include "core/os/file_access.h"
