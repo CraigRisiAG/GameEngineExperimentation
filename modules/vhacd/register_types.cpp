@@ -1,4 +1,7 @@
-
+// This file implements the registration of the VHACD module types within the
+// engine. It provides the `register_vhacd_types` and `unregister_vhacd_types`
+// functions to integrate the convex decomposition functionality into the
+// engine's mesh system.
 #include "register_types.h"
 #include "scene/resources/mesh.h"
 #include "thirdparty/vhacd/public/VHACD.h"
