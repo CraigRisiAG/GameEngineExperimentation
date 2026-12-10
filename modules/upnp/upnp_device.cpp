@@ -1,4 +1,9 @@
-
+// This file implements the UPNPDevice class, which represents a UPnP-enabled
+// device within the network. It provides methods to query the external address,
+// add and delete port mappings, and manage device-specific information such as
+// description URL, service type, and IGD control URLs. The class also includes
+// validation for gateway status and integrates with the engine's class database
+// for scripting and property binding.
 #include "upnp_device.h"
 
 #include "upnp.h"

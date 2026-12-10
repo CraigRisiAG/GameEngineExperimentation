@@ -1,4 +1,8 @@
-
+// This file implements the UPNP class, which provides functionality for
+// discovering UPnP-enabled devices on the network, managing the list of
+// discovered devices, and parsing device descriptions to extract IGD (Internet
+// Gateway Device) information. It integrates with the miniupnpc library to
+// perform network discovery, HTTP requests, and UPnP command execution.
 #include "upnp.h"
 
 #include <miniupnpc/miniwget.h>

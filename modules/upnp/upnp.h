@@ -1,4 +1,8 @@
-
+// This header file declares the UPNP class, which provides functionality for
+// discovering UPnP-enabled devices on the network, managing the list of
+// discovered devices, and parsing device descriptions to extract IGD (Internet
+// Gateway Device) information. It integrates with the miniupnpc library to
+// perform network discovery, HTTP requests, and UPnP command execution.
 #ifndef GODOT_UPNP_H
 #define GODOT_UPNP_H
 
