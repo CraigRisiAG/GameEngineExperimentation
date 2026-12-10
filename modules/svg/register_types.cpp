@@ -1,4 +1,7 @@
-
+// This file registers and unregisters the SVG image loader type within the
+// engine. It provides the functions `register_svg_types` and
+// `unregister_svg_types` to add and remove the ImageLoaderSVG instance from the
+// engine's image format loaders.
 #include "register_types.h"
 
 #include "image_loader_svg.h"

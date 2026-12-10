@@ -1,4 +1,6 @@
-
+// This header file declares the ImageLoaderSVG class and the SVGRasterizer
+// class for loading and rasterizing SVG images. It provides functionality for
+// converting colors within the SVG and creating raster images from SVG data.
 #ifndef IMAGE_LOADER_SVG_H
 #define IMAGE_LOADER_SVG_H
 

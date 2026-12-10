@@ -1,4 +1,6 @@
-
+// This file implements the SVG image loader using the NanoSVG library.
+// It provides the ImageLoaderSVG class for loading SVG images, converting
+// colors, and rasterizing the SVG content into a raster image format.
 #include "image_loader_svg.h"
 
 #include <nanosvg.h>
