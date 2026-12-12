@@ -1,4 +1,6 @@
-
+// This file registers and unregisters the types used by the WebP module in the
+// engine. It includes the necessary headers and provides functions to register
+// and unregister the ImageLoaderWEBP class for handling WebP images.
 #include "register_types.h"
 
 #include "image_loader_webp.h"

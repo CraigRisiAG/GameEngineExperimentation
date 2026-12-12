@@ -1,4 +1,7 @@
-
+// This file implements the image loader for WebP images in the engine.
+// It includes the necessary headers, defines functions for packing and
+// unpacking WebP images, and provides the ImageLoaderWEBP class for loading
+// WebP images from files and memory buffers.
 #include "image_loader_webp.h"
 
 #include "core/io/marshalls.h"
