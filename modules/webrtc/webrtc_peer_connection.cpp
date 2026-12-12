@@ -1,4 +1,8 @@
-
+// This file implements the WebRTCPeerConnection class for the WebRTC module
+// in the engine. It includes the necessary headers and defines the methods for
+// managing the WebRTC peer connection, such as creating data channels,
+// handling offers and answers, managing ICE candidates, polling for network
+// events, and querying the connection state.
 #include "webrtc_peer_connection.h"
 
 WebRTCPeerConnection *(*WebRTCPeerConnection::_create)() = NULL;

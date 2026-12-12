@@ -1,4 +1,8 @@
-
+// This header file declares the WebRTCPeerConnectionGDNative class for the
+// WebRTC module in the engine. It includes the necessary headers and defines
+// the interface for interacting with the native WebRTC peer connection, such as
+// creating data channels, handling offers and answers, managing ICE candidates,
+// polling for network events, and querying the connection state.
 #ifdef WEBRTC_GDNATIVE_ENABLED
 
 #ifndef WEBRTC_PEER_CONNECTION_GDNATIVE_H

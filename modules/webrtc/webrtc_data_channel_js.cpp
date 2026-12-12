@@ -1,4 +1,7 @@
-
+// This file implements the WebRTCDataChannelJS class for the WebRTC module
+// in the engine. It includes the necessary headers and defines the methods for
+// interacting with the JavaScript WebRTC data channel, such as polling, sending
+// and receiving packets, and querying the channel state.
 #ifdef JAVASCRIPT_ENABLED
 
 #include "webrtc_data_channel_js.h"

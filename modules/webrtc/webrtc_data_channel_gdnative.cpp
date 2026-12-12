@@ -1,4 +1,7 @@
-
+// This file implements the WebRTCDataChannelGDNative class for the WebRTC
+// module in the engine. It includes the necessary headers and defines the
+// methods for interacting with the native WebRTC data channel, such as polling,
+// sending and receiving packets, and querying the channel state.
 #ifdef WEBRTC_GDNATIVE_ENABLED
 
 #include "webrtc_data_channel_gdnative.h"

@@ -1,4 +1,7 @@
-
+// This file implements the WebRTCDataChannel class for the WebRTC module
+// in the engine. It includes the necessary headers and defines the methods for
+// interacting with the WebRTC data channel, such as polling, sending and
+// receiving packets, and querying the channel state.
 #include "webrtc_data_channel.h"
 #include "core/project_settings.h"
 

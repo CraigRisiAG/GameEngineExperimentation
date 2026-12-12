@@ -1,3 +1,7 @@
+# This file provides the build configuration for the WebRTC module in the engine.
+# It defines functions to check if the module can be built for a given platform,
+# to configure the build environment, and to specify the documentation classes
+# and paths for the WebRTC module.
 def can_build(env, platform):
     return True
 

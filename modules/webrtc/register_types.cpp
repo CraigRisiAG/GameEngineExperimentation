@@ -1,4 +1,7 @@
-
+// This file registers and unregisters the types used by the WebRTC module in
+// the engine. It includes the necessary headers and provides functions to
+// register and unregister the WebRTC related classes, such as
+// WebRTCPeerConnection, WebRTCDataChannel, and WebRTCMultiplayer.
 #include "register_types.h"
 #include "core/project_settings.h"
 #include "webrtc_data_channel.h"

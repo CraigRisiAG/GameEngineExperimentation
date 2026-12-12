@@ -1,4 +1,8 @@
-
+// This file implements the WebRTCMultiplayer class for the WebRTC module
+// in the engine. It includes the necessary headers and defines the methods for
+// managing multiple WebRTC peer connections, handling peer addition and
+// removal, polling for network events, and managing the transfer mode and
+// target peer.
 #include "webrtc_multiplayer.h"
 
 #include "core/io/marshalls.h"

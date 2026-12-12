@@ -1,4 +1,8 @@
-
+// This header file declares the WebRTCDataChannel class for the WebRTC module
+// in the engine. It includes the necessary headers and defines the interface
+// for interacting with the WebRTC data channel, such as setting the write mode,
+// querying the channel state, sending and receiving packets, and managing the
+// underlying WebRTC data channel implementation.
 #ifndef WEBRTC_DATA_CHANNEL_H
 #define WEBRTC_DATA_CHANNEL_H
 

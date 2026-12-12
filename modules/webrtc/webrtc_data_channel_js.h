@@ -1,4 +1,8 @@
-
+// This header file declares the WebRTCDataChannelJS class for the WebRTC module
+// in the engine. It includes the necessary headers and defines the interface
+// for interacting with the JavaScript WebRTC data channel, such as setting the
+// write mode, querying the channel state, sending and receiving packets, and
+// managing the underlying JavaScript WebRTC data channel implementation.
 #ifdef JAVASCRIPT_ENABLED
 
 #ifndef WEBRTC_DATA_CHANNEL_JS_H
