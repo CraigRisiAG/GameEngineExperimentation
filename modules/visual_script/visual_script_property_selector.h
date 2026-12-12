@@ -1,4 +1,8 @@
-
+// This header file declares the Visual Script property selector for the engine.
+// It defines the VisualScriptPropertySelector class, which provides the
+// functionality to search and select properties of Visual Script nodes, handle
+// input events, update the search results, and display the available properties
+// in a tree structure within the editor.
 #ifndef VISUALSCRIPT_PROPERTYSELECTOR_H
 #define VISUALSCRIPT_PROPERTYSELECTOR_H
 

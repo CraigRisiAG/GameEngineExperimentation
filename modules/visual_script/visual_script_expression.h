@@ -1,4 +1,7 @@
-
+// This header file declares the Visual Script expression node for the engine.
+// It defines the VisualScriptExpression class, which provides the functionality
+// to set and get properties of the expression, manage input and output ports,
+// and handle token parsing and expression compilation for the visual script.
 #ifndef VISUALSCRIPTEXPRESSION_H
 #define VISUALSCRIPTEXPRESSION_H
 

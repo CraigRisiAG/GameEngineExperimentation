@@ -1,4 +1,7 @@
-
+// This header file declares the built-in functions for the Visual Script system
+// in the engine. It defines the function enumeration, provides mechanisms to
+// get function names, argument counts, and execute functions, as well as manage
+// input and output ports.
 #ifndef VISUAL_SCRIPT_BUILTIN_FUNCS_H
 #define VISUAL_SCRIPT_BUILTIN_FUNCS_H
 

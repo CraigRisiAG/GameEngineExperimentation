@@ -1,4 +1,6 @@
-
+// This file implements the Visual Script editor for the engine.
+// It provides the functionality to edit visual scripts, manage signals,
+// and handle undo/redo operations for changes made to the visual script.
 #include "visual_script_editor.h"
 
 #include "core/object.h"

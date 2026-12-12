@@ -1,4 +1,8 @@
-
+// This header file declares the Visual Script yield nodes for the engine.
+// It defines the VisualScriptYield and VisualScriptYieldSignal classes, which
+// provide the functionality to manage input and output ports, handle different
+// yield modes (return, frame, physics frame, wait), and execute the
+// corresponding logic within the visual script.
 #ifndef VISUAL_SCRIPT_YIELD_NODES_H
 #define VISUAL_SCRIPT_YIELD_NODES_H
 

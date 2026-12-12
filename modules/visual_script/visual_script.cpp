@@ -1,4 +1,7 @@
-
+// This file implements the core Visual Script functionality for the engine.
+// It provides the base classes for Visual Script nodes and their instances,
+// handling input and output ports, default input values, breakpoints, and
+// integration with the Visual Script editor.
 #include "visual_script.h"
 
 #include "core/core_string_names.h"

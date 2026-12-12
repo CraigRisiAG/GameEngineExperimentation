@@ -1,3 +1,6 @@
+# This module provides configuration for the Visual Script system in the engine.
+# It defines functions to check build capabilities, configure the environment,
+# and retrieve documentation classes and paths.
 def can_build(env, platform):
     return True
 

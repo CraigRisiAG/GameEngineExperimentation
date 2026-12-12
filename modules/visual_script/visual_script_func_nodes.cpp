@@ -1,4 +1,7 @@
-
+// This file implements the Visual Script function call nodes for the engine.
+// It provides the functionality to manage input and output ports, handle
+// different call modes (self, node path, basic type, instance), and execute
+// function calls within the visual script.
 #include "visual_script_func_nodes.h"
 
 #include "core/engine.h"
@@ -1816,7 +1819,7 @@ int VisualScriptPropertyGet::get_output_sequence_port_count() const {
 bool VisualScriptPropertyGet::has_input_sequence_port() const {
 
   return false; //(call_mode==CALL_MODE_SELF ||
-                //call_mode==CALL_MODE_NODE_PATH)?false:true;
+                // call_mode==CALL_MODE_NODE_PATH)?false:true;
 }
 void VisualScriptPropertyGet::_update_base_type() {
   // cache it because this information may not be available on load

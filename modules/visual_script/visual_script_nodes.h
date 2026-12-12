@@ -1,4 +1,7 @@
-
+// This header file declares the Visual Script nodes for the engine.
+// It defines the VisualScriptFunction and VisualScriptLists classes, which
+// provide the functionality to manage input and output ports, handle different
+// types of nodes, and execute the corresponding logic within the visual script.
 #ifndef VISUAL_SCRIPT_NODES_H
 #define VISUAL_SCRIPT_NODES_H
 

@@ -1,4 +1,7 @@
-
+// This header file declares the core Visual Script functionality for the
+// engine. It provides the base classes for Visual Script nodes and their
+// instances, handling input and output ports, default input values,
+// breakpoints, and integration with the Visual Script editor.
 #ifndef VISUAL_SCRIPT_H
 #define VISUAL_SCRIPT_H
 

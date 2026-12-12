@@ -1,4 +1,7 @@
-
+// This file implements the Visual Script nodes for the engine.
+// It provides the functionality to manage input and output ports, handle
+// different types of nodes, and execute the corresponding logic within
+// the visual script.
 #include "visual_script_nodes.h"
 
 #include "core/engine.h"

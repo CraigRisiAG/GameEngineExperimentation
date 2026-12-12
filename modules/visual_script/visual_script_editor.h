@@ -1,4 +1,7 @@
-
+// This header file declares the Visual Script editor for the engine.
+// It defines the VisualScriptEditor class, which provides the functionality
+// to edit visual scripts, manage signals and variables, and handle undo/redo
+// operations for changes made to the visual script.
 #ifndef VISUALSCRIPT_EDITOR_H
 #define VISUALSCRIPT_EDITOR_H
 

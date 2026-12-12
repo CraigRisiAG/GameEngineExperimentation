@@ -1,4 +1,8 @@
-
+// This header file declares the Visual Script function call nodes for the
+// engine. It defines the VisualScriptFunctionCall class, which provides the
+// functionality to manage input and output ports, handle different call modes
+// (self, node path, basic type, instance), and execute function calls within
+// the visual script.
 #ifndef VISUAL_SCRIPT_FUNC_NODES_H
 #define VISUAL_SCRIPT_FUNC_NODES_H
 

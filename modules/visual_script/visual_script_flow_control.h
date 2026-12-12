@@ -1,4 +1,8 @@
-
+// This header file declares the Visual Script flow control nodes for the
+// engine. It defines the classes for return, condition, while, iterator,
+// sequence, and switch nodes, providing the necessary methods to manage input
+// and output ports, handle return values, and control the flow of execution
+// within the visual script.
 #ifndef VISUAL_SCRIPT_FLOW_CONTROL_H
 #define VISUAL_SCRIPT_FLOW_CONTROL_H
 

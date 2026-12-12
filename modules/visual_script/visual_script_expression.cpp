@@ -1,4 +1,6 @@
-
+// This file implements the Visual Script expression node for the engine.
+// It provides the functionality to set and get properties of the expression,
+// manage input and output ports, and handle token parsing for the expression.
 #include "visual_script_expression.h"
 
 bool VisualScriptExpression::_set(const StringName &p_name,

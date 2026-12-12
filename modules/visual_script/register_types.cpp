@@ -1,4 +1,7 @@
-
+// This file registers and unregisters the types used by the Visual Script
+// system in the engine. It includes the necessary headers, defines the language
+// and editor singletons, and provides functions to register and unregister all
+// Visual Script related classes and nodes.
 #include "register_types.h"
 
 #include "core/engine.h"

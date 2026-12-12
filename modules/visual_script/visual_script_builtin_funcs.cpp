@@ -1,4 +1,7 @@
-
+// This file implements the built-in functions for the Visual Script system in
+// the engine. It defines the function names, provides mechanisms to find
+// functions by name, and determines the argument and port counts for each
+// function.
 #include "visual_script_builtin_funcs.h"
 
 #include "core/class_db.h"

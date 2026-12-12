@@ -1,4 +1,7 @@
-
+// This file implements the Visual Script flow control nodes for the engine.
+// It provides the functionality for return and condition nodes, including
+// managing input and output ports, handling return values, and controlling
+// the flow of execution within the visual script.
 #include "visual_script_flow_control.h"
 
 #include "core/io/resource_loader.h"

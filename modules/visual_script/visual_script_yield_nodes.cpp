@@ -1,4 +1,7 @@
-
+// This file implements the Visual Script yield nodes for the engine.
+// It provides the functionality to manage input and output ports, handle
+// different yield modes (return, frame, physics frame, wait), and execute the
+// corresponding logic within the visual script.
 #include "visual_script_yield_nodes.h"
 
 #include "core/os/os.h"

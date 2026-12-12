@@ -1,4 +1,7 @@
-
+// This file implements the Visual Script property selector for the engine.
+// It provides the functionality to search and select properties of Visual
+// Script nodes, handling input events, updating the search results, and
+// displaying the available properties in a tree structure within the editor.
 #include "visual_script_property_selector.h"
 
 #include "core/os/keyboard.h"
