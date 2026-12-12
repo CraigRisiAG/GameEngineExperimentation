@@ -1,4 +1,8 @@
-
+// This file implements the video stream playback for WebM files in the engine.
+// It includes the necessary headers, defines the MkvReader class for reading
+// WebM files, and provides the VideoStreamPlaybackWebm class for handling
+// video and audio playback, including decoding, texture creation, and audio
+// mixing.
 #include "video_stream_webm.h"
 
 #include "core/os/file_access.h"

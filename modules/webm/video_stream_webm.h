@@ -1,4 +1,8 @@
-
+// This header file declares the classes and functions for handling WebM video
+// streams in the engine. It includes the VideoStreamPlaybackWebm class for
+// playback control, video and audio decoding, and texture management, as well
+// as the VideoStreamWebm resource class and the ResourceFormatLoaderWebm for
+// loading WebM files.
 #ifndef VIDEO_STREAM_WEBM_H
 #define VIDEO_STREAM_WEBM_H
 

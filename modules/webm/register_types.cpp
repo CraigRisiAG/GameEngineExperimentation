@@ -1,4 +1,7 @@
-
+// This file registers and unregisters the types used by the WebM module in the
+// engine. It includes the necessary headers, defines the resource loader for
+// WebM, and provides functions to register and unregister all WebM related
+// classes and resources.
 #include "register_types.h"
 
 #include "video_stream_webm.h"
