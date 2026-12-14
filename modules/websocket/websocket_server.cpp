@@ -1,4 +1,6 @@
-
+// This file implements the WebSocketServer class.
+// It handles WebSocket server functionality, including listening for
+// connections, managing peers, and handling SSL/TLS configuration.
 #include "websocket_server.h"
 
 GDCINULL(WebSocketServer);

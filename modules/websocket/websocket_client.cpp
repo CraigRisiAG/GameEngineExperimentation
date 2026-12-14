@@ -1,4 +1,6 @@
-
+// This file implements the WebSocketClient class.
+// It handles connecting to WebSocket servers, managing SSL verification, and
+// processing incoming and outgoing data.
 #include "websocket_client.h"
 
 GDCINULL(WebSocketClient);

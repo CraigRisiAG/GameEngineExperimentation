@@ -1,4 +1,6 @@
-
+// This file declares the EMWSServer class for the HTML5 platform using
+// Emscripten and WebSockets. It handles WebSocket server functionality,
+// including listening for connections, managing peers, and handling messages.
 #ifndef EMWSSERVER_H
 #define EMWSSERVER_H
 

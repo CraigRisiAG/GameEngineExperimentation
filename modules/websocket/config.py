@@ -1,3 +1,5 @@
+# Configuration for the WebSocket module
+# This module provides configuration for the WebSocket module, including build checks, environment configuration, and documentation paths.
 def can_build(env, platform):
     return True
 

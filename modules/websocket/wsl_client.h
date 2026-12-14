@@ -1,4 +1,7 @@
-
+// This file declares the WSLClient class.
+// It handles WebSocket client functionality, including connecting to a server,
+// performing the handshake, verifying headers, and managing the WebSocket peer
+// context.
 #ifndef WSLCLIENT_H
 #define WSLCLIENT_H
 

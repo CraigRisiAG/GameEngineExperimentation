@@ -1,4 +1,7 @@
-
+// This file declares the WSLPeer class.
+// It handles low-level WebSocket communication, including connection
+// management, data transmission, and configuration of WebSocket-specific
+// options.
 #ifndef WSLPEER_H
 #define WSLPEER_H
 

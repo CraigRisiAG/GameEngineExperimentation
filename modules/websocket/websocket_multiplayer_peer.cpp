@@ -1,4 +1,6 @@
-
+// This file implements the WebSocketMultiplayerPeer class.
+// It handles managing peer connections, packet transmission, and
+// network-related operations for WebSocket-based multiplayer communication.
 #include "websocket_multiplayer_peer.h"
 
 #include "core/os/os.h"

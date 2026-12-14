@@ -1,4 +1,6 @@
-
+// This file declares the WebSocketClient class.
+// It handles connecting to WebSocket servers, managing SSL verification, and
+// processing incoming and outgoing data.
 #ifndef WEBSOCKET_CLIENT_H
 #define WEBSOCKET_CLIENT_H
 

@@ -1,4 +1,7 @@
-
+// This file defines macros for WebSocket client and server buffer settings and
+// implements class creation macros for the engine. It provides default project
+// setting keys for input and output buffers and packets, and macros for
+// creating and managing class instances.
 #ifndef WEBSOCKETMACTOS_H
 #define WEBSOCKETMACTOS_H
 

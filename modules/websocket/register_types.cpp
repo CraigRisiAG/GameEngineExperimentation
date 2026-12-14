@@ -1,4 +1,6 @@
-
+// This file registers and unregisters the WebSocket types for the engine.
+// It sets up project settings for client and server buffer sizes and registers
+// the appropriate classes based on the platform (HTML5 or native).
 #include "register_types.h"
 #include "core/error_macros.h"
 #include "core/project_settings.h"

@@ -1,4 +1,7 @@
-
+// This file implements the WebSocketPeer class.
+// It handles low-level WebSocket communication, including connection
+// management, data transmission, and configuration of WebSocket-specific
+// options.
 #include "websocket_peer.h"
 
 GDCINULL(WebSocketPeer);

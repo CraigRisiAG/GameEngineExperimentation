@@ -1,4 +1,6 @@
-
+// This file declares the EMWSPeer class for the HTML5 platform using Emscripten
+// and WebSockets. It handles WebSocket peer communication, including reading
+// and writing messages, connection status, and closure events.
 #ifndef EMWSPEER_H
 #define EMWSPEER_H
 

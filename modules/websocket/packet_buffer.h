@@ -1,4 +1,6 @@
-
+// This file declares the PacketBuffer template class.
+// It handles buffering of packets with associated metadata, supporting reading,
+// writing, and discarding of packet data.
 #ifndef PACKET_BUFFER_H
 #define PACKET_BUFFER_H
 

@@ -1,3 +1,6 @@
+// This file implements the EMWSClient class for the HTML5 platform using
+// Emscripten and WebSockets. It handles connection, messaging, errors, and
+// closure events for WebSocket communication.
 
 #ifdef JAVASCRIPT_ENABLED
 

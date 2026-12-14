@@ -1,4 +1,7 @@
-
+// This file implements the WSLPeer class.
+// It handles low-level WebSocket communication, including connection
+// management, data transmission, and configuration of WebSocket-specific
+// options.
 #ifndef JAVASCRIPT_ENABLED
 
 #include "wsl_peer.h"

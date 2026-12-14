@@ -1,4 +1,6 @@
-
+// This file declares the WSLServer class.
+// It handles WebSocket server functionality, including managing pending peers,
+// parsing client handshake requests, and performing the WebSocket handshake.
 #ifndef WSLSERVER_H
 #define WSLSERVER_H
 

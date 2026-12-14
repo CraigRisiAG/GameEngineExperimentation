@@ -1,4 +1,6 @@
-
+// This file declares the WebSocketMultiplayerPeer class.
+// It handles managing peer connections, packet transmission, and
+// network-related operations for WebSocket-based multiplayer communication.
 #ifndef WEBSOCKET_MULTIPLAYER_PEER_H
 #define WEBSOCKET_MULTIPLAYER_PEER_H
 

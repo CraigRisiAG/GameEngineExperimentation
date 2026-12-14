@@ -1,4 +1,6 @@
-
+// This file implements the WSLServer class.
+// It handles WebSocket server functionality, including managing pending peers,
+// parsing client handshake requests, and performing the WebSocket handshake.
 #ifndef JAVASCRIPT_ENABLED
 
 #include "wsl_server.h"
