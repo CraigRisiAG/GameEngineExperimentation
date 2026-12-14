@@ -1,3 +1,5 @@
+# This file contains functions used to generate source files during build time.
+# It is typically invoked in a subprocess on Windows to prevent build flakiness.    
 """Functions used to generate source files during build time
 
 All such functions are invoked in a subprocess on Windows to prevent build flakiness.
