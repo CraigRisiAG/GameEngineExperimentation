@@ -1,4 +1,6 @@
 // Configure the root project.
+// This file configures the Gradle settings for the Android Java project.
+// It specifies the root project name and includes the necessary modules.
 rootProject.name = "Godot"
 
 include ':app'

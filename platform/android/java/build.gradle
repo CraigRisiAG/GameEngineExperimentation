@@ -1,3 +1,6 @@
+// This file defines the Gradle build configuration for the Android Java project.
+// It includes tasks for copying binaries and AAR files, generating custom build
+// templates, and coordinating the build process for the Godot engine integration.      
 apply from: 'app/config.gradle'
 
 buildscript {

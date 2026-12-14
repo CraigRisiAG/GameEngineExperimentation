@@ -1,3 +1,7 @@
+
+// This file defines the Gradle build configuration for the Godot Android library.
+// It specifies the Android library plugin, compile SDK version, build tools,
+// and dependencies required for the library.
 apply plugin: 'com.android.library'
 
 dependencies {

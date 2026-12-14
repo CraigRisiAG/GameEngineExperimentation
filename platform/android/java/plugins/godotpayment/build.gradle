@@ -1,3 +1,7 @@
+
+// This file defines the Gradle build configuration for the GodotPayment plugin.
+// It specifies the Android library plugin, compile SDK version, build tools,
+// and dependencies required for the plugin.
 apply plugin: 'com.android.library'
 
 android {
