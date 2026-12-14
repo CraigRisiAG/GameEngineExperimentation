@@ -1,4 +1,5 @@
-
+// This file registers the xatlas_unwrap module types and provides the
+// implementation for the mesh lightmap unwrap callback using xatlas.
 #include "register_types.h"
 
 #include "core/error_macros.h"
