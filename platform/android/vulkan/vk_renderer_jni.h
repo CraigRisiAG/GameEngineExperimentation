@@ -1,12 +1,19 @@
-
+/**
+ * @brief JNI interface header for the Vulkan renderer on Android.
+ *
+ * This file declares the native functions that are called from the Java-side
+ * VkRenderer class to manage the Vulkan rendering lifecycle, including surface
+ * creation, surface changes, rendering, pausing, resuming, and destruction.
+ */
 
 /**
  * @file vk_renderer_jni.h
  * @brief JNI interface for the Vulkan renderer on Android.
  *
- * This header file defines the JNI (Java Native Interface) functions that bridge
- * the Java-side VkRenderer class (org.godotengine.godot.vulkan.VkRenderer) with
- * the native C++ Vulkan rendering implementation.
+ * This header file defines the JNI (Java Native Interface) functions that
+ * bridge the Java-side VkRenderer class
+ * (org.godotengine.godot.vulkan.VkRenderer) with the native C++ Vulkan
+ * rendering implementation.
  *
  * @note All functions are exported with C linkage to prevent C++ name mangling.
  */
@@ -75,12 +82,24 @@
 #include <jni.h>
 
 extern "C" {
-JNIEXPORT void JNICALL Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkSurfaceCreated(JNIEnv *env, jobject obj, jobject j_surface);
-JNIEXPORT void JNICALL Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkSurfaceChanged(JNIEnv *env, jobject object, jobject j_surface, jint width, jint height);
-JNIEXPORT void JNICALL Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkResume(JNIEnv *env, jobject obj);
-JNIEXPORT void JNICALL Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkDrawFrame(JNIEnv *env, jobject obj);
-JNIEXPORT void JNICALL Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkPause(JNIEnv *env, jobject obj);
-JNIEXPORT void JNICALL Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkDestroy(JNIEnv *env, jobject obj);
+JNIEXPORT void JNICALL
+Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkSurfaceCreated(
+    JNIEnv *env, jobject obj, jobject j_surface);
+JNIEXPORT void JNICALL
+Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkSurfaceChanged(
+    JNIEnv *env, jobject object, jobject j_surface, jint width, jint height);
+JNIEXPORT void JNICALL
+Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkResume(JNIEnv *env,
+                                                              jobject obj);
+JNIEXPORT void JNICALL
+Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkDrawFrame(JNIEnv *env,
+                                                                 jobject obj);
+JNIEXPORT void JNICALL
+Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkPause(JNIEnv *env,
+                                                             jobject obj);
+JNIEXPORT void JNICALL
+Java_org_godotengine_godot_vulkan_VkRenderer_nativeOnVkDestroy(JNIEnv *env,
+                                                               jobject obj);
 }
 
 #endif // VK_RENDERER_JNI_H
