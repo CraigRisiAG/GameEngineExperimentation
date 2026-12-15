@@ -1,7 +1,7 @@
 
-// This file defines the CMake build configuration for the Godot Android library.
-// It specifies the minimum required CMake version, project name, C++ standard,
-// and includes the source and header files for building the library.   
+#// This file defines the CMake build configuration for the Godot Android library.
+#// It specifies the minimum required CMake version, project name, C++ standard,
+#// and includes the source and header files for building the library.   
 cmake_minimum_required(VERSION 3.6)
 project(godot)
 
