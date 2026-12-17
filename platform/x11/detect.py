@@ -1,3 +1,12 @@
+#!/usr/bin/env python3
+#
+#file detect.py
+
+#brief Detection script for X11 platform.
+
+#This script checks for the availability of X11 and its dependencies,
+#and provides configuration options for building with X11 support.
+
 import os
 import platform
 import sys

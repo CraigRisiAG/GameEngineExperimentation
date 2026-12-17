@@ -1,8 +1,6 @@
-"""Functions used to generate source files during build time
+# This file contains functions used to generate source files during build time for the X11 platform in Godot Engine.
 
-All such functions are invoked in a subprocess on Windows to prevent build flakiness.
-
-"""
+# All such functions are invoked in a subprocess on Windows to prevent build flakiness.
 import os
 from platform_methods import subprocess_main
 
