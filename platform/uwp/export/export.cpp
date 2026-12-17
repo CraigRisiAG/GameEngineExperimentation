@@ -1,4 +1,11 @@
-
+/**
+ * @file export.cpp
+ * @brief UWP-specific Appx packaging implementation.
+ *
+ * This file contains the implementation of the AppxPackager class, which is
+ * responsible for creating Appx packages for the UWP platform, including
+ * handling file headers, central directory records, and content types.
+ */
 #include "export.h"
 #include "core/bind/core_bind.h"
 #include "core/crypto/crypto_core.h"

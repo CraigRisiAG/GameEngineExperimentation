@@ -1,3 +1,8 @@
+#@file detect.py
+#@brief Server platform detection for the build system.
+
+# This file contains functions to detect and configure the server platform,
+# including build options, compiler flags, and dependencies.
 import os
 import platform
 import sys

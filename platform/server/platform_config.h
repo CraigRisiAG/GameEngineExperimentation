@@ -1,4 +1,10 @@
-
+/**
+ * @file platform_config.h
+ * @brief Server platform configuration.
+ *
+ * This file contains platform-specific configuration macros and includes
+ * necessary headers for the server platform.
+ */
 #if defined(__linux__) || defined(__APPLE__)
 #include <alloca.h>
 #endif

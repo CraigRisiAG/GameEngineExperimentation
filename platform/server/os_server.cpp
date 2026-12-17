@@ -1,4 +1,11 @@
-
+/**
+ * @file os_server.cpp
+ * @brief Server platform OS implementation.
+ *
+ * This file contains the implementation of the OS_Server class, which handles
+ * server-specific OS functionality, including video and audio driver
+ * management, input handling, and main loop control.
+ */
 #include "os_server.h"
 
 #include "core/print_string.h"

@@ -1,4 +1,11 @@
-
+/**
+ * @file os_server.h
+ * @brief Server platform OS interface.
+ *
+ * This file declares the OS_Server class, which provides the interface for
+ * server-specific OS functionality, including video and audio driver
+ * management, input handling, and main loop control.
+ */
 #ifndef OS_SERVER_H
 #define OS_SERVER_H
 
