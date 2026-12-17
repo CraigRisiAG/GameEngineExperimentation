@@ -1,4 +1,11 @@
-
+/**
+ * @file windows_terminal_logger.cpp
+ * @brief Windows platform terminal logger implementation for Godot.
+ *
+ * This file contains the implementation of the WindowsTerminalLogger class,
+ * which provides logging functionality to the Windows terminal, including
+ * error reporting with color-coded output.
+ */
 #include "windows_terminal_logger.h"
 
 #ifdef WINDOWS_ENABLED

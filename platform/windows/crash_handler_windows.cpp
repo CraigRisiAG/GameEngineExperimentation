@@ -1,4 +1,11 @@
-
+/**
+ * @file crash_handler_windows.cpp
+ * @brief Windows crash handler implementation.
+ *
+ * This file contains the implementation of the crash handler for the Windows
+ * platform, including exception handling, backtrace generation, and symbol
+ * resolution using the Windows Debug Help library.
+ */
 #include "crash_handler_windows.h"
 
 #include "core/os/os.h"

@@ -1,4 +1,10 @@
-
+/**
+ * @file joypad_windows.cpp
+ * @brief Windows platform joystick handling for Godot.
+ *
+ * This file contains the implementation of the JoypadWindows class, which
+ * manages joystick input on the Windows platform using DirectInput and XInput.
+ */
 #include "joypad_windows.h"
 
 #include <oleauto.h>

@@ -1,4 +1,11 @@
-
+/**
+ * @file os_windows.h
+ * @brief Windows platform OS integration declaration for Godot.
+ *
+ * This file contains the declaration of the OS_Windows class, which
+ * provides integration with the Windows operating system, including
+ * input handling, window management, and platform-specific utilities.
+ */
 #ifndef OS_WINDOWS_H
 #define OS_WINDOWS_H
 

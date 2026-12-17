@@ -1,4 +1,10 @@
-
+/**
+ * @file joypad_windows.h
+ * @brief Windows platform joystick handling declaration for Godot.
+ *
+ * This file contains the declaration of the JoypadWindows class, which
+ * manages joystick input on the Windows platform using DirectInput and XInput.
+ */
 #ifndef JOYPAD_WINDOWS_H
 #define JOYPAD_WINDOWS_H
 

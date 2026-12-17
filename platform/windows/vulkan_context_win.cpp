@@ -1,4 +1,11 @@
-
+/**
+ * @file vulkan_context_win.cpp
+ * @brief Windows platform Vulkan context implementation for Godot.
+ *
+ * This file contains the implementation of the VulkanContextWindows class,
+ * which provides integration with the Vulkan API on the Windows platform,
+ * including surface creation and window management.
+ */
 #include "vulkan_context_win.h"
 #include <vulkan/vulkan_win32.h>
 

@@ -1,4 +1,11 @@
-
+/**
+ * @file os_windows.cpp
+ * @brief Windows platform OS integration for Godot.
+ *
+ * This file contains the implementation of the OS_Windows class, which
+ * provides integration with the Windows operating system, including
+ * console handling, monitor enumeration, and debugging support.
+ */
 // Must include Winsock before windows.h (included by os_windows.h)
 #include "drivers/unix/net_socket_posix.h"
 

@@ -1,4 +1,11 @@
-
+/**
+ * @file export.cpp
+ * @brief Windows exporter implementation.
+ *
+ * This file contains the implementation of the EditorExportPlatformWindows
+ * class, which provides functionality for exporting projects to the Windows
+ * platform, including handling of code signing and resource editing.
+ */
 #include "core/os/file_access.h"
 #include "core/os/os.h"
 #include "editor/editor_export.h"

@@ -1,4 +1,11 @@
-
+/**
+ * @file vulkan_context_win.h
+ * @brief Windows platform Vulkan context declaration for Godot.
+ *
+ * This file contains the declaration of the VulkanContextWindows class,
+ * which provides integration with the Vulkan API on the Windows platform,
+ * including surface creation and window management.
+ */
 #ifndef VULKAN_DEVICE_WIN_H
 #define VULKAN_DEVICE_WIN_H
 

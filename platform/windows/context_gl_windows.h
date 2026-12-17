@@ -1,4 +1,11 @@
-
+/**
+ * @file context_gl_windows.h
+ * @brief OpenGL context declaration for Windows.
+ *
+ * This file contains the declaration of the ContextGL_Windows class, which
+ * manages an OpenGL context on the Windows platform, including context
+ * creation, buffer swapping, and VSync handling.
+ */
 #if defined(OPENGL_ENABLED) || defined(GLES_ENABLED)
 
 // Author: Juan Linietsky <reduzio@gmail.com>, (C) 2008

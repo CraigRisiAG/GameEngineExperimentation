@@ -1,4 +1,11 @@
-
+/**
+ * @file godot_windows.cpp
+ * @brief Windows platform entry point for Godot.
+ *
+ * This file contains the main entry point for the Godot engine on Windows,
+ * including command line parsing, wide character handling, and integration
+ * with the Windows API for application startup.
+ */
 #include "main/main.h"
 #include "os_windows.h"
 

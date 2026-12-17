@@ -1,8 +1,15 @@
-"""Functions used to generate source files during build time
-
-All such functions are invoked in a subprocess on Windows to prevent build flakiness.
-
 """
+@file platform_windows_builders.py
+@brief Windows platform build helpers for Godot.
+
+This file contains functions used to generate source files during build time
+specifically for the Windows platform. All such functions are invoked in a
+subprocess on Windows to prevent build flakiness.
+"""
+
+# All such functions are invoked in a subprocess on Windows to prevent build flakiness.
+
+
 import os
 from platform_methods import subprocess_main
 

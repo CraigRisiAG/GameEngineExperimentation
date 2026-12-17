@@ -1,4 +1,11 @@
-
+/**
+ * @file windows_terminal_logger.h
+ * @brief Windows platform terminal logger declaration for Godot.
+ *
+ * This file contains the declaration of the WindowsTerminalLogger class,
+ * which provides logging functionality to the Windows terminal, including
+ * error reporting with color-coded output.
+ */
 #ifndef WINDOWS_TERMINAL_LOGGER_H
 #define WINDOWS_TERMINAL_LOGGER_H
 

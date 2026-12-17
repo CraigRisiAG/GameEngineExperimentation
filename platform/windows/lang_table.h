@@ -1,4 +1,10 @@
-
+/**
+ * @file lang_table.h
+ * @brief Windows platform language table for Godot.
+ *
+ * This file contains the mapping between locale strings and Windows
+ * language identifiers (LANG_*) and sublanguage identifiers (SUBLANG_*).
+ */
 #ifndef LANG_TABLE_H
 #define LANG_TABLE_H
 

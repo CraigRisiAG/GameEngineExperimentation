@@ -1,4 +1,11 @@
-
+/**
+ * @file context_gl_windows.cpp
+ * @brief OpenGL context implementation for Windows.
+ *
+ * This file contains the implementation of the ContextGL_Windows class, which
+ * manages an OpenGL context on the Windows platform, including context
+ * creation, buffer swapping, and VSync handling.
+ */
 #if defined(OPENGL_ENABLED) || defined(GLES_ENABLED)
 
 // Author: Juan Linietsky <reduzio@gmail.com>, (C) 2008

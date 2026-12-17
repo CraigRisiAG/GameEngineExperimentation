@@ -1,3 +1,10 @@
+#@file detect.py
+# @brief Windows platform detection and configuration.
+#
+# This file contains functions for detecting the Windows platform, checking
+# build capabilities, and setting up environment options for building on
+# Windows, including handling of MSVC and MinGW compilers.
+
 import methods
 import os
 

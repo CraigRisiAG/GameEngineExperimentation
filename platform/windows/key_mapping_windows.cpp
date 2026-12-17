@@ -1,4 +1,10 @@
-
+/**
+ * @file key_mapping_windows.cpp
+ * @brief Windows platform key mapping for Godot.
+ *
+ * This file contains the implementation of key mapping between Windows
+ * virtual key codes and Godot's internal key codes.
+ */
 #include "key_mapping_windows.h"
 
 #include <stdio.h>
