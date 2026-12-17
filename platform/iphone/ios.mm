@@ -1,4 +1,10 @@
-
+/**
+ * @file ios.mm
+ * @brief Implementation of iOS-specific functionality.
+ *
+ * This file provides the native implementation for interacting with iOS features,
+ * including alerts, device model retrieval, and App Store rating URLs.
+ */
 #include "ios.h"
 #include <sys/sysctl.h>
 

@@ -1,4 +1,11 @@
-
+/**
+ * @file game_center.mm
+ * @brief Implementation of the GameCenter integration for iPhone.
+ *
+ * This file provides the native implementation for interacting with Apple's
+ * Game Center, including authentication, posting scores, and awarding
+ * achievements.
+ */
 #ifdef GAME_CENTER_ENABLED
 
 #include "game_center.h"

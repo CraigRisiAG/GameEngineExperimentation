@@ -1,4 +1,10 @@
-
+/**
+ * @file main.m
+ * @brief Entry point for the iPhone application.
+ *
+ * This file contains the main function which initializes the application,
+ * sets up the autorelease pool, and starts the UIApplicationMain loop.
+ */
 #import "app_delegate.h"
 
 #import <UIKit/UIKit.h>

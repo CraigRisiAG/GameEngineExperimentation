@@ -1,4 +1,10 @@
-
+/**
+ * @file gl_view.mm
+ * @brief Implementation of the OpenGL view for iPhone.
+ *
+ * This file provides the native implementation for the OpenGL view,
+ * including keyboard handling, video playback, and safe area calculations.
+ */
 #import "gl_view.h"
 
 #include "core/os/keyboard.h"
