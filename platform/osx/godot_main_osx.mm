@@ -1,4 +1,11 @@
-
+/**
+ * @file godot_main_osx.mm
+ * @brief Main entry point for the OSX platform.
+ *
+ * This file contains the main function for the OSX platform, handling
+ * command-line arguments, initializing the OS and main engine, and
+ * managing the application lifecycle.
+ */
 #include "main/main.h"
 
 #include "os_osx.h"

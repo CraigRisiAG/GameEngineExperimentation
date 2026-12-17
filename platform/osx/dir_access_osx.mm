@@ -1,4 +1,11 @@
-
+/**
+ * @file dir_access_osx.mm
+ * @brief Directory access implementation for OSX.
+ *
+ * This file contains the implementation of the DirAccessOSX class, which
+ * provides functionality for accessing and enumerating directories on OSX,
+ * including handling of mounted volumes and Unicode file names.
+ */
 #include "dir_access_osx.h"
 
 #if defined(UNIX_ENABLED) || defined(LIBC_FILEIO_ENABLED)

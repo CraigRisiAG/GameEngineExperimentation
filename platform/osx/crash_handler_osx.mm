@@ -1,4 +1,11 @@
-
+/**
+ * @file crash_handler_osx.mm
+ * @brief Crash handler implementation for OSX.
+ *
+ * This file contains the implementation of the crash handler for OSX, which
+ * captures crashes, generates backtraces, and attempts to provide readable
+ * function names and file/line information using atos.
+ */
 #include "crash_handler_osx.h"
 
 #include "core/os/os.h"

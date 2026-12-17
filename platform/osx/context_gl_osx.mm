@@ -1,4 +1,11 @@
-
+/**
+ * @file context_gl_osx.mm
+ * @brief OpenGL context implementation for OSX.
+ *
+ * This file contains the implementation of the ContextGL_OSX class, which
+ * manages an OpenGL context on OSX, including context creation, buffer
+ * swapping, and VSync control.
+ */
 #include "context_gl_osx.h"
 
 #if defined(OPENGL_ENABLED) || defined(GLES_ENABLED)

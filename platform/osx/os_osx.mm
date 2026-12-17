@@ -1,4 +1,11 @@
-
+/**
+ * @file os_osx.mm
+ * @brief OSX platform-specific OS implementation.
+ *
+ * This file contains the implementation of the OS_OSX class, which provides
+ * OSX-specific functionality for window management, input handling, and
+ * integration with the Cocoa framework.
+ */
 #include "os_osx.h"
 
 #include "core/os/keyboard.h"

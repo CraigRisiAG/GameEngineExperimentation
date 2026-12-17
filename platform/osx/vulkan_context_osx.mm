@@ -1,4 +1,11 @@
-
+/**
+ * @file vulkan_context_osx.mm
+ * @brief Vulkan context implementation for OSX.
+ *
+ * This file contains the implementation of the VulkanContextOSX class, which
+ * manages a Vulkan context on OSX, including surface creation and window
+ * management specific to the macOS platform.
+ */
 #include "vulkan_context_osx.h"
 #include <vulkan/vulkan_macos.h>
 
