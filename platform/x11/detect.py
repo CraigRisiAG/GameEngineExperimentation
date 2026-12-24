@@ -62,7 +62,8 @@ def can_build():
     return True
 
 def get_opts():
-    from SCons.Variables import BoolVariable, EnumVariable
+    # SCons is an optional build-time dependency and is not available in the editor environment.
+    from SCons.Variables import BoolVariable, EnumVariable  # type: ignore[import-not-found]
 
     return [
         BoolVariable('use_llvm', 'Use the LLVM compiler', False),
