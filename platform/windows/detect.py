@@ -8,6 +8,18 @@
 import methods
 import os
 
+try:
+    import SCons  # type: ignore[import-not-found]
+    from SCons.Variables import BoolVariable, EnumVariable  # type: ignore[import-not-found]
+except ImportError:
+    SCons = None
+
+    def BoolVariable(name, help_text, default):
+        return (name, help_text, default)
+
+    def EnumVariable(name, help_text, default, allowed_values):
+        return (name, help_text, default, allowed_values)
+
 # To match other platforms
 STACK_SIZE = 8388608
 
@@ -51,8 +63,6 @@ def can_build():
 
 
 def get_opts():
-    from SCons.Variables import BoolVariable, EnumVariable
-
     mingw32 = ""
     mingw64 = ""
     if (os.name == "posix"):
@@ -113,6 +123,8 @@ def setup_msvc_manual(env):
             (or Visual Studio settings) that is being used to run SCons. As a consequence, bits argument is disabled. Run scons again without bits
             argument (example: scons p=windows) and SCons will attempt to detect what MSVC compiler will be executed and inform you.
             """)
+        if SCons is None:
+            raise RuntimeError("Bits argument should not be used when using VCINSTALLDIR")
         raise SCons.Errors.UserError("Bits argument should not be used when using VCINSTALLDIR")
 
     # Force bits arg
@@ -151,7 +163,7 @@ def setup_msvc_auto(env):
     env['TARGET_ARCH'] = None
     if env['bits'] != 'default':
         env['TARGET_ARCH'] = {'32': 'x86', '64': 'x86_64'}[env['bits']]
-    if env.has_key('msvc_version'):
+    if 'msvc_version' in env:
            env['MSVC_VERSION'] = env['msvc_version']
     env.Tool('msvc')
     env.Tool('mssdk')                      # we want the MS SDK
@@ -212,8 +224,9 @@ def configure_msvc(env, manual_msvc_config):
         env.AppendUnique(CCFLAGS=['/utf-8'])
     env.AppendUnique(CXXFLAGS=['/TP']) # assume all sources are C++
     if manual_msvc_config: # should be automatic if SCons found it
-        if os.getenv("WindowsSdkDir") is not None:
-            env.Prepend(CPPPATH=[os.getenv("WindowsSdkDir") + "/Include"])
+        windows_sdk_dir = os.getenv("WindowsSdkDir")
+        if windows_sdk_dir:
+            env.Prepend(CPPPATH=[windows_sdk_dir + "/Include"])
         else:
             print("Missing environment variable: WindowsSdkDir")
 
@@ -246,8 +259,9 @@ def configure_msvc(env, manual_msvc_config):
     env.Append(LINKFLAGS=[p + env["LIBSUFFIX"] for p in LIBS])
 
     if manual_msvc_config:
-        if os.getenv("WindowsSdkDir") is not None:
-            env.Append(LIBPATH=[os.getenv("WindowsSdkDir") + "/Lib"])
+        windows_sdk_dir = os.getenv("WindowsSdkDir")
+        if windows_sdk_dir:
+            env.Append(LIBPATH=[windows_sdk_dir + "/Lib"])
         else:
             print("Missing environment variable: WindowsSdkDir")
 
@@ -262,8 +276,16 @@ def configure_msvc(env, manual_msvc_config):
             env.AppendUnique(LINKFLAGS=['/LTCG'])
 
     if manual_msvc_config:
-        env.Prepend(CPPPATH=[p for p in os.getenv("INCLUDE").split(";")])
-        env.Append(LIBPATH=[p for p in os.getenv("LIB").split(";")])
+        include_paths = os.getenv("INCLUDE")
+        library_paths = os.getenv("LIB")
+        if include_paths:
+            env.Prepend(CPPPATH=[p for p in include_paths.split(";") if p])
+        else:
+            print("Missing environment variable: INCLUDE")
+        if library_paths:
+            env.Append(LIBPATH=[p for p in library_paths.split(";") if p])
+        else:
+            print("Missing environment variable: LIB")
 
     # Incremental linking fix
     env['BUILDERS']['ProgramOriginal'] = env['BUILDERS']['Program']
