@@ -41,7 +41,14 @@ def get_platform(platform):
 
 
 def get_opts():
-    from SCons.Variables import BoolVariable, EnumVariable
+    try:
+        from SCons.Variables import BoolVariable, EnumVariable  # type: ignore[import-not-found]
+    except ImportError:
+        def BoolVariable(name, help, default):
+            return (name, help, default)
+
+        def EnumVariable(name, help, default, allowed_values):
+            return (name, help, default, allowed_values)
 
     return [
         ('ANDROID_NDK_ROOT', 'Path to the Android NDK', os.environ.get("ANDROID_NDK_ROOT", 0)),
