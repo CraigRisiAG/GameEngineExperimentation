@@ -17,6 +17,7 @@ Functions:
 """
 import os
 
+import platform
 import sys
 
 
@@ -37,7 +38,7 @@ def can_build():
 
 
 def get_opts():
-    from SCons.Variables import EnumVariable
+    from SCons.Variables import EnumVariable  # pyright: ignore[reportMissingImports]
 
     return [
         EnumVariable('debug_symbols', 'Add debugging symbols to release builds', 'yes', ('yes', 'no', 'full')),
@@ -103,7 +104,7 @@ def configure(env):
     if not env['builtin_bullet']:
         # We need at least version 2.88
         import subprocess
-        bullet_version = subprocess.check_output(['pkg-config', 'bullet', '--modversion']).strip()
+        bullet_version = subprocess.check_output(['pkg-config', 'bullet', '--modversion'], text=True).strip()
         if bullet_version < "2.88":
             # Abort as system bullet was requested but too old
             print("Bullet: System version {0} does not match minimal requirements ({1}). Aborting.".format(bullet_version, "2.88"))
