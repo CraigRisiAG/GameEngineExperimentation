@@ -1,10 +1,15 @@
-/ explain1
+// Rasterizer implementation for the visual server
+// This file contains the implementation of the Rasterizer for the visual
+// server.
+// It includes the creation of Rasterizer instances, management of instance
+// dependencies, and singleton handling for RasterizerCanvas and
+// RasterizerStorage.
 #include "rasterizer.h"
 
 #include "core/os/os.h"
 #include "core/print_string.h"
 
-    Rasterizer *(*Rasterizer::_create_func)() = NULL;
+Rasterizer *(*Rasterizer::_create_func)() = NULL;
 
 void RasterizerScene::InstanceDependency::instance_notify_changed(
     bool p_aabb, bool p_dependencies) {
