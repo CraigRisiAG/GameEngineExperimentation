@@ -2,6 +2,7 @@
 // spatial hash with vector pre-allocation.
 #include "../servers/physics/spatial_hash_optimized.h"
 #include <chrono>
+#include <cstdio>
 #include <gtest/gtest.h>
 #include <random>
 
@@ -196,8 +197,8 @@ TEST_F(SpatialHashPerformanceTest, CacheHitPerformance) {
           .count();
 
   printf("1000 queries with pre-allocated cache:\n");
-  printf("  Total time: %lld µs\n", duration);
-  printf("  Per query: %.2f µs\n", (double)duration / 1000);
+  printf("  Total time: %lld us\n", duration);
+  printf("  Per query: %.2f us\n", (double)duration / 1000);
   printf("  Expected: 8-15 µs/query (with cache)\n");
   printf("  Without cache: 20-30 µs/query (with allocations)\n");
 
@@ -253,9 +254,9 @@ TEST_F(SpatialHashPerformanceTest, QueryVarianceTest) {
       std::chrono::duration_cast<std::chrono::microseconds>(t2 - t1).count();
 
   printf("Query performance variance:\n");
-  printf("  Small  (1 cell):   %.2f µs/query\n", (double)small_duration / 100);
-  printf("  Medium (8 cells):  %.2f µs/query\n", (double)medium_duration / 100);
-  printf("  Large  (27 cells): %.2f µs/query\n", (double)large_duration / 100);
+  printf("  Small  (1 cell):   %.2f us/query\n", (double)small_duration / 100);
+  printf("  Medium (8 cells):  %.2f us/query\n", (double)medium_duration / 100);
+  printf("  Large  (27 cells): %.2f us/query\n", (double)large_duration / 100);
   printf("All should be <20 µs due to pre-allocated cache\n");
 }
 
@@ -304,7 +305,7 @@ TEST_F(SpatialHashPerformanceTest, PhysicsFrameSimulation) {
   printf("  Queries per frame: %d\n", queries_per_frame);
   printf("  Total queries: %lld\n", queries_total);
   printf("  Total time: %lld µs\n", total_time);
-  printf("  Per query: %lld µs\n", per_query);
+  printf("  Per query: %lld us\n", per_query);
   printf("  Expected: 8-15 µs (with cache)\n");
 
   // At 60 FPS, each frame is 16.67 ms
